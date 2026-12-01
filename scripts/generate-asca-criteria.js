@@ -3,7 +3,7 @@ const path = require("path");
 
 const LANGUAGES = ["fr"];
 const REFERENTIAL_ID = "raweb-2.0";
-const EXPECTED_CRITERIA_COUNT = 173;
+const EXPECTED_CRITERIA_COUNT = 174;
 
 /**
  * Remove Markdown formatting that ASCA does not need in criterion labels.

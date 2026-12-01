@@ -39,17 +39,17 @@
                 "Il n’y a aucun texte faisant office de nom accessible entre `<canvas>` et `</canvas>`."
               ],
               "6": [
-                "Chaque [zone non cliquable](#zone-non-cliquable) (élément `<area>` sans attribut `href`) de décoration, vérifie-t-elle une de ces conditions ?",
+                "Chaque [zone non cliquable](#zone-non-cliquable) (élément `<area>` sans attribut `href`) de décoration vérifie-t-elle une de ces conditions ?",
                 "L’élément `<area>` possède un attribut `alt` vide (`alt=\"\"`) et est dépourvu de tout autre attribut permettant de fournir un [nom accessible](#nom-accessible-d-image).",
                 "L’élément `<area>` possède un attribut WAI-ARIA `aria-hidden=\"true\"`.",
-                "L’élément `<area>` possède un `role=\"presentation\"` ou un `role=\"none\"` et est dépourvue des attributs `title`, `aria-label` et `aria-labelledby`."
+                "L’élément `<area>` possède un `role=\"presentation\"` ou un `role=\"none\"` et est dépourvu des attributs `title`, `aria-label` et `aria-labelledby`."
               ]
             },
             "technicalNote": [
               "1. Lorsqu’une image est associée à une légende, la note technique des WCAG recommande de prévoir systématiquement un [nom accessible](#nom-accessible-d-image) (cf. <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#1.8\">critère 1.8</a>). Dans ce cas le critère 1.1 est non applicable.\r",
               "2. Si une image se trouve imbriquée dans un élément possédant un attribut `aria-hidden=\"true\"`, alors elle sera considérée comme étant masquée pour les technologies d’assistance.\r",
               "3. Dans le cas d’une image vectorielle (élément `<svg>`) de décoration qui serait affichée au travers d’un élément `<use href=\"…\">` enfant de l’élément `<svg>`, le test 1.2.4 s’appliquera également à l’élément `<svg>` associé par le biais de l’élément `<use>`.\r",
-              "4. En raison du mauvais support de certains lecteurs d’écrans, si un élément `<img>` possédant un attribut `alt` vide se trouve dans un élément `<figure>`, il est recommandé d’ajouter sur l’élément `<img>` un attribut WAI-ARIA `aria-hidden=\"true\"`, un `role=\"presentation\"` ou un `role=\"none\"`."
+              "4. En raison du mauvais support de certains lecteurs d’écran, si un élément `<img>` possédant un attribut `alt` vide se trouve dans un élément `<figure>`, il est recommandé d’ajouter sur l’élément `<img>` un attribut WAI-ARIA `aria-hidden=\"true\"`, un `role=\"presentation\"` ou un `role=\"none\"`."
             ],
             "references": {
               "EN301549-V4": "9.1.1.1",
@@ -74,22 +74,22 @@
                 "Chaque image (élément `<img>` ou élément possédant l’attribut WAI-ARIA `role=\"img\"`) porteuse d’information a-t-elle un nom accessible ?"
               ],
               "2": [
-                "Chaque image vectorielle (élément `<svg>`) porteuse d’information, vérifie-t-elle ces conditions ?",
+                "Chaque image vectorielle (élément `<svg>`) porteuse d’information vérifie-t-elle ces conditions ?",
                 "L’élément `<svg>` possède un attribut WAI-ARIA `role=\"img\"`.",
                 "L’élément `<svg>` a un nom accessible."
               ],
               "3": [
-                "Chaque [image objet](#image-objet) (élément `<object>` avec l’attribut `type=\"image/…\"`) porteuse d’information, vérifie-t-elle une de ces conditions ?",
+                "Chaque [image objet](#image-objet) (élément `<object>` avec l’attribut `type=\"image/…\"`) porteuse d’information vérifie-t-elle une de ces conditions ?",
                 "L’élément `<object>` possède un attribut WAI-ARIA `role=\"img\"`.",
                 "L’élément `<object>` possède un nom accessible."
               ],
               "4": [
-                "Chaque image embarquée (élément `<embed>` avec l’attribut `type=\"image/…\"`) porteuse d’information, vérifie-t-elle une de ces conditions ?",
+                "Chaque image embarquée (élément `<embed>` avec l’attribut `type=\"image/…\"`) porteuse d’information vérifie-t-elle une de ces conditions ?",
                 "L’élément `<embed>` possède un attribut WAI-ARIA `role=\"img\"`.",
                 "L’élément `<embed>` possède un nom accessible."
               ],
               "5": [
-                "Chaque image bitmap (élément `<canvas>`) porteuse d’information, vérifie-t-elle une de ces conditions ?",
+                "Chaque image bitmap (élément `<canvas>`) porteuse d’information vérifie-t-elle une de ces conditions ?",
                 "L’élément `<canvas>` possède un nom accessible et un attribut WAI-ARIA `role=\"img\"`.",
                 "Un [contenu alternatif](#contenu-alternatif) est présent entre les éléments `<canvas>` et `</canvas>`."
               ],
@@ -108,7 +108,7 @@
               {
                 "ul": [
                   "- Le bouton est contrôlé par son type, par exemple, le type `submit` ou `reset`, et fait partie d’un formulaire. Dans ce cas, le nom accessible de l’image doit être évalué avec la thématique « Formulaires » ;\r",
-                  "- Le bouton est contrôlé par un dispositif JavaScript. Dans ce cas, le nom accessible de l’image doit être évalué avec la thématique « Composants interactifs »."
+                  "- Le bouton est contrôlé par un dispositif JavaScript. Dans ce cas, le nom accessible de l’image doit être évalué avec la thématique « Composants d’interface »."
                 ]
               }
             ],
@@ -132,28 +132,28 @@
         {
           "criterium": {
             "number": 3,
-            "title": "Pour chaque image [porteuse d’information](#image-porteuse-d-information) ayant un [nom accessible](#nom-accessible-d-image), ce nom accessible est-il pertinent (hors cas particuliers) ?",
+            "title": "Pour chaque [image porteuse d’information](#image-porteuse-d-information) ayant un [nom accessible](#nom-accessible-d-image), ce nom accessible est-il pertinent (hors cas particuliers) ?",
             "tests": {
               "1": [
-                "Pour chaque image (élément`<img>` ou élément possédant l’attribut WAI-ARIA `role=\"img\"`) porteuse d’information, ayant un nom accessible, ce nom accessible est-il pertinent (hors cas particuliers) ?"
+                "Pour chaque image (élément `<img>` ou élément possédant l’attribut WAI-ARIA `role=\"img\"`) porteuse d’information, ayant un nom accessible, ce nom accessible est-il pertinent (hors cas particuliers) ?"
               ],
               "2": [
-                "Pour chaque image vectorielle (élément`<svg>`) porteuse d’information, ayant un nom accessible, ce nom accessible est-il pertinent (hors cas particuliers) ?"
+                "Pour chaque image vectorielle (élément `<svg>`) porteuse d’information, ayant un nom accessible, ce nom accessible est-il pertinent (hors cas particuliers) ?"
               ],
               "3": [
-                "Pour chaque [image objet](#image-objet) (élément`<object>` avec l’attribut `type=\"image/…\"`) porteuse d’information, ayant un nom accessible, ce nom accessible est-il pertinent (hors cas particuliers) ?"
+                "Pour chaque [image objet](#image-objet) (élément `<object>` avec l’attribut `type=\"image/…\"`) porteuse d’information, ayant un nom accessible, ce nom accessible est-il pertinent (hors cas particuliers) ?"
               ],
               "4": [
-                "Pour chaque image embarquée (élément`<embed>` avec l’attribut `type=\"image/…\"`) porteuse d’information, ayant un nom accessible, ce nom accessible est-il pertinent (hors cas particuliers) ?"
+                "Pour chaque image embarquée (élément `<embed>` avec l’attribut `type=\"image/…\"`) porteuse d’information, ayant un nom accessible, ce nom accessible est-il pertinent (hors cas particuliers) ?"
               ],
               "5": [
-                "Pour chaque image bitmap (élément`<canvas>`) porteuse d’information, ayant un nom accessible, ce nom accessible est-il pertinent (hors cas particuliers) ?"
+                "Pour chaque image bitmap (élément `<canvas>`) porteuse d’information, ayant un nom accessible, ce nom accessible est-il pertinent (hors cas particuliers) ?"
               ],
               "6": [
-                "Pour chaque [zone](#zone-d-une-image-reactive) (élément`<area>`) d’une [image réactive](#image-reactive) porteuse d’information, ayant un nom accessible, ce nom accessible est-il pertinent (hors cas particuliers) ?"
+                "Pour chaque [zone](#zone-d-une-image-reactive) (élément `<area>`) d’une [image réactive](#image-reactive) porteuse d’information, ayant un nom accessible, ce nom accessible est-il pertinent (hors cas particuliers) ?"
               ],
               "7": [
-                "Pour chaque image bitmap (élément`<canvas>`) porteuse d’information et ayant un contenu entre `<canvas>` et `</canvas>`, ce contenu est-il [correctement restitué par les technologies d’assistance](#correctement-restitue-par-les-technologies-d-assistance) ?"
+                "Pour chaque image bitmap (élément `<canvas>`) porteuse d’information et ayant un contenu entre `<canvas>` et `</canvas>`, ce contenu est-il [correctement restitué par les technologies d’assistance](#correctement-restitue-par-les-technologies-d-assistance) ?"
               ],
               "8": [
                 "Pour chaque image porteuse d’information et ayant un nom accessible, le nom accessible est-il [court et concis](#nom-accessible-court-et-concis) (hors cas particuliers) ?"
@@ -165,7 +165,7 @@
             "particularCases": [
               "Le critère ne s’applique pas lorsque l’image est utilisée comme [CAPTCHA](#captcha) ou comme [image-test](#image-test), c’est-à-dire qu’il n’est pas possible de donner un nom accessible pertinent sans détruire l’objet du CAPTCHA ou du test.\r",
               "\r",
-              "Note : le cas des CAPTCHA et des images-test est traité de manière spécifique par le <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#1.4\">critère 1.4</a>."
+              "**Note :** le cas des CAPTCHA et des images-test est traité de manière spécifique par le <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#1.4\">critère 1.4</a>."
             ],
             "references": {
               "EN301549-V4": "9.1.1.1",
@@ -223,7 +223,7 @@
         {
           "criterium": {
             "number": 5,
-            "title": "Chaque image [porteuse d’information](#image-porteuse-d-information) a-t-elle, si nécessaire, une [description détaillée](#description-detaillee-image) ?",
+            "title": "Chaque [image porteuse d’information](#image-porteuse-d-information) a-t-elle, si nécessaire, une [description détaillée](#description-detaillee-image) ?",
             "tests": {
               "1": [
                 "Chaque image (élément `<img>` ou élément possédant l’attribut WAI-ARIA `role=\"img\"`) porteuse d’information, qui nécessite une description détaillée, vérifie-t-elle une de ces conditions ?",
@@ -246,7 +246,7 @@
                 "Il existe un [lien ou un bouton adjacent](#lien-ou-bouton-adjacent) permettant d’accéder à la description détaillée."
               ],
               "5": [
-                "Chaque image bitmap (élément `<canvas>`), porteuse d’information, qui nécessite une description détaillée, vérifie-t-elle une de ces conditions ?",
+                "Chaque image bitmap (élément `<canvas>`) porteuse d’information, qui nécessite une description détaillée, vérifie-t-elle une de ces conditions ?",
                 "Il existe un [nom accessible](#nom-accessible-d-image) contenant la référence à une description détaillée adjacente à l’image.",
                 "Il existe un [lien ou un bouton adjacent](#lien-ou-bouton-adjacent) permettant d’accéder à la description détaillée.",
                 "Il existe un contenu textuel entre `<canvas>` et `</canvas>` faisant référence à une description détaillée adjacente à l’image.",
@@ -290,28 +290,28 @@
         {
           "criterium": {
             "number": 6,
-            "title": "Pour chaque image [porteuse d’information](#image-porteuse-d-information) ayant une [description détaillée](#description-detaillee-image), cette description est-elle pertinente ?",
+            "title": "Pour chaque [image porteuse d’information](#image-porteuse-d-information) ayant une [description détaillée](#description-detaillee-image), cette description est-elle pertinente ?",
             "tests": {
               "1": [
-                "Chaque image (élément `<img>`) porteuse d’information, ayant une description détaillée, cette description est-elle pertinente ?"
+                "Pour chaque image (élément `<img>`) porteuse d’information, ayant une description détaillée, cette description est-elle pertinente ?"
               ],
               "2": [
-                "Chaque image vectorielle (élément `<svg>`) porteuse d’information, ayant une description détaillée, cette description est-elle pertinente ?"
+                "Pour chaque image vectorielle (élément `<svg>`) porteuse d’information, ayant une description détaillée, cette description est-elle pertinente ?"
               ],
               "3": [
-                "Chaque [image objet](#image-objet) (élément `<object>` avec l’attribut `type=\"image/…\"`) porteuse d’information, ayant une description détaillée, cette description est-elle pertinente ?"
+                "Pour chaque [image objet](#image-objet) (élément `<object>` avec l’attribut `type=\"image/…\"`) porteuse d’information, ayant une description détaillée, cette description est-elle pertinente ?"
               ],
               "4": [
-                "Chaque image embarquée (élément `<embed>` avec l’attribut `type=\"image/…\"`) porteuse d’information, ayant une description détaillée, cette description est-elle pertinente ?"
+                "Pour chaque image embarquée (élément `<embed>` avec l’attribut `type=\"image/…\"`) porteuse d’information, ayant une description détaillée, cette description est-elle pertinente ?"
               ],
               "5": [
-                "Chaque image bitmap (élément `<canvas>`) porteuse d’information, ayant une description détaillée, cette description est-elle pertinente ?"
+                "Pour chaque image bitmap (élément `<canvas>`) porteuse d’information, ayant une description détaillée, cette description est-elle pertinente ?"
               ],
               "6": [
-                "Chaque [bouton](#bouton-formulaire) de type image (élément `<input>` avec l’attribut `type=\"image\"`) porteur d’information, ayant une description détaillée, cette description est-elle pertinente ?"
+                "Pour chaque [bouton](#bouton-formulaire) de type image (élément `<input>` avec l’attribut `type=\"image\"`) porteur d’information, ayant une description détaillée, cette description est-elle pertinente ?"
               ],
               "7": [
-                "Chaque image porteuse d’information accompagnée d’une description détaillée et qui utilise un passage de texte associé via un attribut WAI-ARIA `aria-describedby`, ce passage de texte est-il pertinent ?"
+                "Pour chaque image porteuse d’information accompagnée d’une description détaillée et qui utilise un passage de texte associé via un attribut WAI-ARIA `aria-describedby`, ce passage de texte est-il pertinent ?"
               ]
             },
             "references": {
@@ -357,7 +357,7 @@
               {
                 "ul": [
                   "- le texte fait partie d’un logo ou d’un élément associé à l’identité graphique d’un organisme ou d’une société ;\r",
-                  "- le texte contenu dans l’élément graphique est utilisé comme [CAPTCHA](#captcha) ou comme [image-test](#image-test)) ;\r",
+                  "- le texte contenu dans l’élément graphique est utilisé comme [CAPTCHA](#captcha) ou comme [image-test](#image-test) ;\r",
                   "- le texte fait partie d’un élément dont l’exactitude graphique est considérée comme [essentielle](#essentiel) à la bonne transmission de l’information véhiculée par l’image."
                 ]
               }
@@ -386,27 +386,27 @@
             "title": "Chaque [légende d’image](#legende-d-image) est-elle, si nécessaire, correctement reliée à l’image correspondante ?",
             "tests": {
               "1": [
-                "Chaque image pourvue d’une légende (élément `<img>`, `<input>` avec l’attribut `type=\"image\"` ou possédant un attribut WAI-ARIA `role=\"img\"` associée à une légende adjacente), vérifie-t-elle, si nécessaire, ces conditions ?",
+                "Chaque image pourvue d’une légende (élément `<img>`, `<input>` avec l’attribut `type=\"image\"` ou possédant un attribut WAI-ARIA `role=\"img\"` associée à une légende adjacente) vérifie-t-elle, si nécessaire, ces conditions ?",
                 "L’image et sa légende adjacente sont contenues dans un élément `<figure>`.",
                 "La légende est contenue dans un élément `<figcaption>`."
               ],
               "2": [
-                "Chaque image vectorielle pourvue d’une légende (élément `<svg>` associé à une légende adjacente), vérifie-t-elle, si nécessaire, ces conditions ?",
+                "Chaque image vectorielle pourvue d’une légende (élément `<svg>` associé à une légende adjacente) vérifie-t-elle, si nécessaire, ces conditions ?",
                 "L’image vectorielle et sa légende adjacente sont contenues dans un élément `<figure>`.",
                 "La légende est contenue dans un élément `<figcaption>`."
               ],
               "3": [
-                "Chaque [image objet](#image-objet) pourvue d’une légende (élément `<object>` avec l’attribut `type=\"image/…\"` associée à une légende adjacente), vérifie-t-elle, si nécessaire, ces conditions ?",
+                "Chaque [image objet](#image-objet) pourvue d’une légende (élément `<object>` avec l’attribut `type=\"image/…\"` associée à une légende adjacente) vérifie-t-elle, si nécessaire, ces conditions ?",
                 "L’image objet et sa légende adjacente sont contenues dans un élément `<figure>`.",
                 "La légende est contenue dans un élément `<figcaption>`."
               ],
               "4": [
-                "Chaque image embarquée pourvue d’une légende (élément `<embed>` associée à une légende adjacente), vérifie-t-elle, si nécessaire, ces conditions ?",
+                "Chaque image embarquée pourvue d’une légende (élément `<embed>` associée à une légende adjacente) vérifie-t-elle, si nécessaire, ces conditions ?",
                 "L’image embarquée et sa légende adjacente sont contenues dans un élément `<figure>`.",
                 "La légende est contenue dans un élément `<figcaption>`."
               ],
               "5": [
-                "Chaque image bitmap pourvue d’une légende (élément  `<canvas>` associée à une légende adjacente), vérifie-t-elle, si nécessaire, ces conditions ?",
+                "Chaque image bitmap pourvue d’une légende (élément `<canvas>` associée à une légende adjacente) vérifie-t-elle, si nécessaire, ces conditions ?",
                 "L’image bitmap et sa légende adjacente sont contenues dans un élément `<figure>`.",
                 "La légende est contenue dans un élément `<figcaption>`."
               ]
@@ -499,7 +499,7 @@
                 "Pour chaque [média temporel](#media-temporel-type-son-video-et-synchronise) véhiculant une information, l’information est accompagnée d’une alternative visible qui ne repose pas sur la couleur. Cette règle est-elle respectée ?"
               ],
               "6": [
-                "Dans chaque page web, chaque [composant en environnement de texte dont la nature n’est pas évidente](#composant-dont-la-nature-n-est-pas-evidente) vérifie-t-il ces conditions ?",
+                "Dans chaque page web, chaque [composant d’interface en environnement de texte dont la nature n’est pas évidente](#composant-dont-la-nature-n-est-pas-evidente) vérifie-t-il ces conditions ?",
                 "La couleur du texte du composant d’interface a un rapport de [contraste](#contraste) supérieur ou égal à 3:1 par rapport au texte environnant.",
                 "Le composant d’interface dispose d’une indication visuelle au survol autre qu’un changement de couleur.",
                 "Le composant d’interface dispose d’une indication visuelle au focus autre qu’un changement de couleur."
@@ -532,7 +532,7 @@
                 "Pour chaque indication de couleur donnée par un texte, l’information est accompagnée d’une alternative accessible aux technologies d’assistance. Cette règle est-elle respectée ?"
               ],
               "3": [
-                "Pour chaque [image véhiculant une information](#image-vehiculant-une-information-donnee-par-la-couleur), l’information  est accompagnée d’une alternative accessible aux technologies d’assistance. Cette règle est-elle respectée ?"
+                "Pour chaque [image véhiculant une information](#image-vehiculant-une-information-donnee-par-la-couleur), l’information est accompagnée d’une alternative accessible aux technologies d’assistance. Cette règle est-elle respectée ?"
               ],
               "4": [
                 "Pour chaque [propriété CSS déterminant une couleur](#propriete-css-determinant-une-couleur) et véhiculant une information, l’information est accompagnée d’une alternative accessible aux technologies d’assistance. Cette règle est-elle respectée ?"
@@ -544,7 +544,6 @@
             "references": {
               "EN301549-V4": "9.1.3.1",
               "WCAG": "1.3.1",
-              "RAWEB1.1": 3.1,
               "Techniques": [
                 "G117",
                 "G138"
@@ -558,22 +557,22 @@
             "title": "Dans chaque page web, le [contraste](#contraste) entre la couleur du texte et la couleur de son arrière-plan est-il suffisamment élevé (hors cas particuliers) ?",
             "tests": {
               "1": [
-                "Dans chaque page web, le texte et le texte en image sans effet de graisse d’une taille restituée inférieure à 24px vérifient-ils une de ces conditions (hors cas particuliers) ?",
-                "Le rapport de contraste entre le texte et son arrière-plan est de 4.5:1, au moins.",
-                "Un [mécanisme](#mecanisme-qui-permet-d-afficher-un-rapport-de-contraste-conforme) permet à l’utilisateur d’afficher le texte avec un rapport de contraste de 4.5:1, au moins."
+                "Dans chaque page web, le texte et le texte en image sans effet de graisse, d’une taille restituée inférieure à 24 px, vérifient-ils une de ces conditions (hors cas particuliers) ?",
+                "Le rapport de contraste entre le texte et son arrière-plan est de 4,5:1, au moins.",
+                "Un [mécanisme](#mecanisme-qui-permet-d-afficher-un-rapport-de-contraste-conforme) permet à l’utilisateur d’afficher le texte avec un rapport de contraste de 4,5:1, au moins."
               ],
               "2": [
-                "Dans chaque page web, le texte et le texte en image en gras d’une taille restituée inférieure à 18,5px vérifient-ils une de ces conditions (hors cas particuliers) ?",
-                "Le rapport de contraste entre le texte et son arrière-plan est de 4.5:1, au moins.",
-                "Un [mécanisme](#mecanisme-qui-permet-d-afficher-un-rapport-de-contraste-conforme) permet à l’utilisateur d’afficher le texte avec un rapport de contraste de 4.5:1, au moins."
+                "Dans chaque page web, le texte et le texte en image en gras, d’une taille restituée inférieure à 18,5 px, vérifient-ils une de ces conditions (hors cas particuliers) ?",
+                "Le rapport de contraste entre le texte et son arrière-plan est de 4,5:1, au moins.",
+                "Un [mécanisme](#mecanisme-qui-permet-d-afficher-un-rapport-de-contraste-conforme) permet à l’utilisateur d’afficher le texte avec un rapport de contraste de 4,5:1, au moins."
               ],
               "3": [
-                "Dans chaque page web, le texte et le texte en image sans effet de graisse d’une taille restituée supérieure ou égale à 24px vérifient-ils une de ces conditions (hors cas particuliers) ?",
+                "Dans chaque page web, le texte et le texte en image sans effet de graisse, d’une taille restituée supérieure ou égale à 24 px, vérifient-ils une de ces conditions (hors cas particuliers) ?",
                 "Le rapport de contraste entre le texte et son arrière-plan est de 3:1, au moins.",
                 "Un [mécanisme](#mecanisme-qui-permet-d-afficher-un-rapport-de-contraste-conforme) permet à l’utilisateur d’afficher le texte avec un rapport de contraste de 3:1, au moins."
               ],
               "4": [
-                "Dans chaque page web, le texte et le texte en image en gras d’une taille restituée supérieure ou égale à 18,5px vérifient-ils une de ces conditions (hors cas particuliers) ?",
+                "Dans chaque page web, le texte et le texte en image en gras, d’une taille restituée supérieure ou égale à 18,5 px, vérifient-ils une de ces conditions (hors cas particuliers) ?",
                 "Le rapport de contraste entre le texte et son arrière-plan est de 3:1, au moins.",
                 "Un [mécanisme](#mecanisme-qui-permet-d-afficher-un-rapport-de-contraste-conforme) permet à l’utilisateur d’afficher le texte avec un rapport de contraste de 3:1, au moins."
               ],
@@ -615,30 +614,25 @@
         {
           "criterium": {
             "number": 4,
-            "title": "Dans chaque page web, le contraste entre les couleurs des [éléments non textuels](#contenu-non-textuel) porteurs d’information et les [couleurs contiguës](#couleur-contigue) est-il suffisamment élevé (hors cas particuliers) ?",
+            "title": "Dans chaque page web, le contraste entre les couleurs des [éléments non textuels](#element-non-textuel) porteurs d’information et les [couleurs contiguës](#couleur-contigue) est-il suffisamment élevé (hors cas particuliers) ?",
             "tests": {
               "1": [
-                "Dans chaque page web, le rapport de contraste entre les couleurs d’un composant d’interface dans ses différents états et la couleur d’arrière-plan contiguë vérifie-t-il une de ces conditions (hors cas particuliers) ?",
-                "Le rapport de contraste est de 3:1, au moins.",
-                "Un [mécanisme](#mecanisme-qui-permet-d-afficher-un-rapport-de-contraste-conforme) permet un rapport de contraste de 3:1, au moins."
+                "Dans chaque page web, les éléments non textuels nécessaires à l’identification des composants d’interface et des états de ces composants vérifient-ils une de ces conditions (hors cas particuliers) ?",
+                "Le rapport de contraste des éléments avec les couleurs contiguës est de 3:1, au moins.",
+                "Un [mécanisme de remplacement](#mecanisme-qui-permet-d-afficher-un-rapport-de-contraste-conforme) permet d’afficher le composant avec un rapport de contraste de 3:1, au moins."
               ],
               "2": [
-                "Dans chaque page web, le rapport de contraste des différentes couleurs composant un [élément graphique](#element-graphique), lorsqu’elles sont nécessaires à sa compréhension, et les couleurs contiguës, vérifie-t-il une de ces conditions (hors cas particuliers) ?",
-                "Le rapport de contraste est de 3:1, au moins.",
-                "Un [mécanisme](#mecanisme-qui-permet-d-afficher-un-rapport-de-contraste-conforme) permet un rapport de contraste de 3:1, au moins."
+                "Dans chaque page web, les éléments non textuels nécessaires à la compréhension du contenu vérifient-ils une de ces conditions (hors cas particuliers) ?",
+                "Le rapport de contraste des éléments avec les couleurs contiguës est de 3:1, au moins.",
+                "Un [mécanisme de remplacement](#mecanisme-qui-permet-d-afficher-un-rapport-de-contraste-conforme) permet d’afficher l’élément avec un rapport de contraste de 3:1, au moins."
               ],
               "3": [
-                "Dans chaque page web, le rapport de contraste des différentes couleurs contiguës entre elles d’un [élément graphique](#element-graphique), lorsqu’elles sont nécessaires à sa compréhension, vérifie-t-il une de ces conditions (hors cas particuliers) ?",
+                "Dans chaque page web, le rapport de contraste de chaque style du focus défini par l’auteur avec les différentes couleurs contiguës vérifie-t-il une de ces conditions (hors cas particuliers) ?",
                 "Le rapport de contraste est de 3:1, au moins.",
                 "Un [mécanisme](#mecanisme-qui-permet-d-afficher-un-rapport-de-contraste-conforme) permet un rapport de contraste de 3:1, au moins."
               ],
               "4": [
-                "Dans chaque page web, le rapport de contraste de chaque style du focus défini par l’auteur avec les différentes couleurs contiguës, vérifie-t-il une de ces conditions (hors cas particuliers) ?",
-                "Le rapport de contraste est de 3:1, au moins.",
-                "Un [mécanisme](#mecanisme-qui-permet-d-afficher-un-rapport-de-contraste-conforme) permet un rapport de contraste de 3:1, au moins."
-              ],
-              "5": [
-                "Dans le [mécanisme qui permet d’afficher un rapport de contraste](#mecanisme-qui-permet-d-afficher-un-rapport-de-contraste-conforme) conforme, les couleurs du composant ou des [éléments graphiques](#element-graphique) porteurs d’informations qui le composent, sont-elles suffisamment contrastées ?"
+                "Dans le [mécanisme qui permet d’afficher un rapport de contraste](#mecanisme-qui-permet-d-afficher-un-rapport-de-contraste-conforme) conforme, les éléments non textuels porteurs d’informations qui le composent sont-ils suffisamment contrastés ?"
               ]
             },
             "particularCases": [
@@ -648,7 +642,7 @@
                 "ul": [
                   "- Les composants d’interface inactifs (par exemple, un bouton avec un attribut `disabled`) sur lesquels aucune action n’est possible.\r",
                   "- Les composants d’interface pour lesquels l’apparence est gérée par les styles natifs du navigateur sans aucune modification par l’auteur (par exemple, le style au focus natif dans Chrome ou Firefox).\r",
-                  "- Les composants d’interface pour lesquels la couleur n’est pas nécessaire pour identifier les composants ou leurs états (par exemple, un groupe de liens faisant office de navigation dont la position dans la page, la taille et la couleur du texte permettent de comprendre qu’il s’agit de liens même si la couleur du soulignement des liens avec le fond blanc n’a pas un ratio de 3:1 et que le texte lui a un ratio de 4.5:1).\r",
+                  "- Les composants d’interface pour lesquels la couleur n’est pas nécessaire pour identifier les composants ou leurs états (par exemple, un groupe de liens faisant office de navigation dont la position dans la page, la taille et la couleur du texte permettent de comprendre qu’il s’agit de liens même si la couleur du soulignement des liens avec le fond blanc n’a pas un rapport de contraste de 3:1 et que le texte lui a un rapport de contraste de 4,5:1).\r",
                   "- Les éléments graphiques ou parties d’élément graphique non porteur d’information ou ayant une alternative (description longue, informations identiques visibles dans la page).\r",
                   "- Les éléments graphiques ou parties d’élément graphique faisant partie d’un logo ou du nom de marque d’un organisme ou d’une société.\r",
                   "- Les éléments graphiques ou parties d’élément graphique dont la présentation est [essentielle](#essentiel) à l’information véhiculée (par exemple, drapeaux, logotypes, photos de personnes ou de scènes, captures d’écran, diagrammes médicaux, carte de chaleurs).\r",
@@ -657,7 +651,7 @@
               }
             ],
             "technicalNote": [
-              "Le critère 3.4 évalue uniquement les contrastes  **des éléments non textuels porteurs d’information**. Pour évaluer le contraste d’un texte, même s’il est présent dans un composant d’interface, c’est le <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#3.3\">critère 3.3</a> qui s’applique."
+              "Le critère 3.4 évalue uniquement les contrastes **des éléments non textuels porteurs d’information**. Pour évaluer le contraste d’un texte, même s’il est présent dans un composant d’interface, c’est le <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#3.3\">critère 3.3</a> qui s’applique."
             ],
             "references": {
               "EN301549-V4": "9.1.4.11",
@@ -710,7 +704,7 @@
             "title": "Chaque [média temporel](#media-temporel-type-son-video-et-synchronise) est-il clairement identifiable (hors cas particuliers) ?",
             "tests": {
               "1": [
-                "Pour chaque média temporel seulement son, seulement vidéo ou synchronisé, le contenu textuel adjacent permet-il d’identifier clairement le média temporel (hors cas particuliers) ?"
+                "Pour chaque média temporel seulement audio, seulement vidéo ou synchronisé, le contenu textuel adjacent permet-il d’identifier clairement le média temporel (hors cas particuliers) ?"
               ]
             },
             "particularCases": [
@@ -733,12 +727,12 @@
             "title": "Chaque [média temporel](#media-temporel-type-son-video-et-synchronise) pré-enregistré a-t-il, si nécessaire, une [transcription textuelle](#transcription-textuelle-media-temporel) ou une [audiodescription](#audiodescription-synchronisee-media-temporel) (hors cas particuliers) ?",
             "tests": {
               "1": [
-                "Chaque média temporel seulement audio pré-enregistré, vérifie-t-il, si nécessaire, une de ces conditions (hors cas particuliers) ?",
+                "Chaque média temporel seulement audio pré-enregistré vérifie-t-il, si nécessaire, une de ces conditions (hors cas particuliers) ?",
                 "Il existe une transcription textuelle accessible via un [lien ou bouton adjacent](#lien-ou-bouton-adjacent).",
                 "Il existe une transcription textuelle adjacente clairement identifiable."
               ],
               "2": [
-                "Chaque média temporel  seulement vidéo pré-enregistré vérifie-t-il, si nécessaire, une de ces conditions (hors cas particuliers) ?",
+                "Chaque média temporel seulement vidéo pré-enregistré vérifie-t-il, si nécessaire, une de ces conditions (hors cas particuliers) ?",
                 "Il existe une [version alternative « audio seulement »](#version-alternative-audio-seulement) accessible via un lien ou bouton adjacent.",
                 "Il existe une version alternative « audio seulement » adjacente clairement identifiable.",
                 "Il existe une transcription textuelle accessible via un lien ou bouton adjacent.",
@@ -877,7 +871,7 @@
                 "Chaque média temporel seulement vidéo pré-enregistré a-t-il, si nécessaire, une audiodescription synchronisée (hors cas particuliers) ?"
               ],
               "2": [
-                "Chaque média temporel synchronisé pré-enregistré dont l’accès aux informations visuelles importantes ne dépend pas de la temporalité de la vidéo, vérifie-t-il une de ces conditions (hors cas particuliers) ?",
+                "Chaque média temporel synchronisé pré-enregistré dont l’accès aux informations visuelles importantes ne dépend pas de la temporalité de la vidéo vérifie-t-il une de ces conditions (hors cas particuliers) ?",
                 "Le média temporel a une audiodescription synchronisée.",
                 "Il existe une alternative texte aux informations visuelles importantes accessible via [un lien ou d’un bouton adjacent](#lien-ou-bouton-adjacent).",
                 "Il existe une [transcription textuelle](#transcription-textuelle-media-temporel) qui contient l’ensemble des informations visuelles importantes."
@@ -917,7 +911,7 @@
                 "Pour chaque média temporel seulement vidéo ou synchronisé pré-enregistré ayant une audiodescription synchronisée, celle-ci est-elle pertinente (hors cas particuliers) ?"
               ],
               "2": [
-                "Pour chaque média temporel synchronisé pré-enregistré dont l’accès aux informations visuelles importantes ne dépend pas de la temporalité de la vidéo ayant une alternative sous forme de texte, vérifie-t-elle une de ces conditions (hors cas particuliers) ?",
+                "Pour chaque média temporel synchronisé pré-enregistré dont l’accès aux informations visuelles importantes ne dépend pas de la temporalité de la vidéo et ayant une alternative sous forme de texte, cette alternative vérifie-t-elle une de ces conditions (hors cas particuliers) ?",
                 "L’alternative sous forme de texte contient les informations visuelles importantes.",
                 "La [transcription textuelle](#transcription-textuelle-media-temporel) contient les informations visuelles importantes."
               ]
@@ -1015,6 +1009,9 @@
               "EN301549-V4": "9.1.2.2",
               "WCAG": "1.2.2",
               "RAWEB1.1": [
+                "4.4.1"
+              ],
+              "C-RAWEB1.1": [
                 "4.4.1[C1]",
                 "4.4.1[C2]"
               ],
@@ -1064,7 +1061,7 @@
             "tests": {
               "1": [
                 "Pour chaque média temporel synchronisé en direct ayant des sous-titres synchronisés, une piste de sous-titres au moins respecte-t-elle ces conditions (hors cas particuliers) ?",
-                "Les sous-titres sont dans la langue de la vidéo ;",
+                "Les sous-titres sont dans la langue de la vidéo.",
                 "Les sous-titres sont pertinents."
               ]
             },
@@ -1077,6 +1074,9 @@
               "EN301549-V4": "9.1.2.4",
               "WCAG": "1.2.4",
               "RAWEB1.1": [
+                "4.4.2"
+              ],
+              "C-RAWEB1.1": [
                 "4.4.2[C1]",
                 "4.4.2[C2]"
               ],
@@ -1104,11 +1104,15 @@
               "\r",
               "Les médias temporels synchronisés en direct diffusés via un site web soumis à la [loi du 28 mai 2019](https://legilux.public.lu/eli/etat/leg/loi/2019/05/28/a373/jo) sont exemptés.\r",
               "\r",
-              "Le critère ne s’applique pas aux sous-titres sont incrustés dans la vidéo (<em lang=\"en\">open captions</em>)."
+              "Le critère ne s’applique pas aux sous-titres incrustés dans la vidéo (<em lang=\"en\">open captions</em>)."
             ],
             "references": {
               "EN301549-V4": "7.1.2",
               "RAWEB1.1": [
+                "4.4.1",
+                "4.4.2"
+              ],
+              "C-RAWEB1.1": [
                 "4.4.1[C3]",
                 "4.4.2[C3]"
               ]
@@ -1153,6 +1157,9 @@
               "EN301549-V4": "9.1.4.2",
               "WCAG": "1.4.2",
               "RAWEB1.1": [
+                "4.10.1"
+              ],
+              "C-RAWEB1.1": [
                 "4.10.1[C2]",
                 "4.10.1[C3]"
               ],
@@ -1387,10 +1394,7 @@
             "title": "Pour chaque [tableau de données ayant un titre visible](#tableau-de-donnees-ayant-un-titre-visible), le titre est-il correctement associé au tableau de données ?",
             "tests": {
               "1": [
-                "Chaque tableau de données ayant un titre visible, a-t-il un [nom accessible](#nom-accessible-de-tableau-de-donnees) ?"
-              ],
-              "2": [
-                "Chaque tableau de données ayant un titre visible, a-t-il un [nom accessible](#nom-accessible-de-tableau-de-donnees) ?"
+                "Chaque tableau de données ayant un titre visible a-t-il un [nom accessible](#nom-accessible-de-tableau-de-donnees) ?"
               ]
             },
             "references": {
@@ -1414,7 +1418,7 @@
                 "Lorsque le tableau a un titre visible, le nom accessible contient la même information que le titre visible."
               ],
               "2": [
-                "Pour chaque tableau de données pourvu de plusieurs propriétés de nommage, les contenus associés à chacune des propriétés de nommage apportent des informations similaires ?"
+                "Pour chaque tableau de données pourvu de plusieurs propriétés de nommage, les contenus associés à chacune des propriétés de nommage apportent-ils des informations similaires ?"
               ]
             },
             "references": {
@@ -1522,15 +1526,16 @@
             "title": "Pour chaque [tableau de mise en forme](#tableau-de-mise-en-forme), le rôle n’est pas présenté aux technologies d’assistance. Cette règle est-elle respectée ?",
             "tests": {
               "1": [
-                "Pour chaque tableau de mise en forme, l’élément  `<table>` possède-t-il un attribut WAI-ARIA `role=\"presentation\"` ?"
+                "Pour chaque tableau de mise en forme, l’élément `<table>` possède-t-il un attribut WAI-ARIA `role=\"presentation\"` ?"
               ]
             },
             "references": {
-              "EN301549-V4": "9.4.1.2",
-              "WCAG": "4.1.2",
-              "RAWEB1.1": "5.3.1[C2]",
+              "EN301549-V4": "9.1.3.1",
+              "WCAG": "1.3.1",
+              "RAWEB1.1": "5.3.1",
+              "C-RAWEB1.1": "5.3.1[C2]",
               "Techniques": [
-                "ARIA4"
+                "G140"
               ]
             }
           }
@@ -1547,7 +1552,8 @@
             "references": {
               "EN301549-V4": "9.1.3.2",
               "WCAG": "1.3.2",
-              "RAWEB1.1": "5.3.1[C1]",
+              "RAWEB1.1": "5.3.1",
+              "C-RAWEB1.1": "5.3.1[C1]",
               "Techniques": [
                 "F49"
               ]
@@ -1608,7 +1614,7 @@
         {
           "criterium": {
             "number": 2,
-            "title": "Chaque [lien](#lien) ayant un [nom accessible](#nom-accessible-de-lien), ce nom accessible est-il pertinent (hors cas particuliers) ?",
+            "title": "Pour chaque [lien](#lien) ayant un [nom accessible](#nom-accessible-de-lien), ce nom accessible est-il pertinent (hors cas particuliers) ?",
             "tests": {
               "1": [
                 "Chaque [lien texte](#lien-texte) ayant un nom accessible vérifie-t-il une de ces conditions (hors cas particuliers) ?",
@@ -1638,7 +1644,7 @@
                 "Dans chaque page web, les [liens identiques](#lien-identique) ayant un nom accessible ont-ils les mêmes fonctions et destinations ?"
               ],
               "6": [
-                "Chaque lien ayant une [description accessible](#description-accessible), cette description est-elle pertinente ?"
+                "Pour chaque lien ayant une [description accessible](#description-accessible), cette description est-elle pertinente ?"
               ]
             },
             "particularCases": [
@@ -1685,19 +1691,19 @@
                 ]
               },
               "\r",
-              "Note : si l’intitulé visible représente une expression mathématique, les symboles mathématiques peuvent être repris littéralement pour servir de nom accessible (ex. : « A &gt; B »). Il est laissé à l’utilisateur le soin d’opérer la correspondance entre l’expression et ce qu’il doit épeler compte tenu de la connaissance qu’il a du fonctionnement de son logiciel de saisie vocale (« A plus grand que B » ou « A supérieur à B »)."
+              "**Note :** si l’intitulé visible représente une expression mathématique, les symboles mathématiques peuvent être repris littéralement pour servir de nom accessible (ex. : « A &gt; B »). Il est laissé à l’utilisateur le soin d’opérer la correspondance entre l’expression et ce qu’il doit épeler compte tenu de la connaissance qu’il a du fonctionnement de son logiciel de saisie vocale (« A plus grand que B » ou « A supérieur à B »)."
             ],
             "technicalNote": [
               "Lorsque l’intitulé visible est complété par une autre expression dans le nom accessible :\r",
               "\r",
               {
                 "ul": [
-                  "- WCAG insiste sur le placement de l’intitulé visible au début du nom accessible sans toutefois réserver l’exclusivité de cet emplacement ;\r",
-                  "- WCAG considère comme un cas d’échec une correspondance non exacte de la chaîne de caractères de l’intitulé visible au sein du nom accessible.\r"
+                  "- Les WCAG insistent sur le placement de l’intitulé visible au début du nom accessible sans toutefois réserver l’exclusivité de cet emplacement ;\r",
+                  "- Les WCAG considèrent comme un cas d’échec une correspondance non exacte de la chaîne de caractères de l’intitulé visible au sein du nom accessible.\r"
                 ]
               },
               "\r",
-              "Par exemple, si l’on considère l’intitulé visible « Commander maintenant » complété dans le nom accessible par l’expression « produit X», on peut avoir les différents cas suivants :\r",
+              "Par exemple, si l’on considère l’intitulé visible « Commander maintenant » complété dans le nom accessible par l’expression « produit X », on peut avoir les différents cas suivants :\r",
               "\r",
               {
                 "ul": [
@@ -1726,14 +1732,14 @@
             "title": "Chaque [lien](#lien) ayant la même fonction et répété plusieurs fois dans une même page ou dans un [ensemble de pages](#ensemble-de-pages) est-il, si nécessaire, [cohérent](#noms-accessibles-et-intitules-visibles-coherents) ?",
             "tests": {
               "1": [
-                "Pour chaque lien avec un [intitulé visible](#intitule-visible) ayant la même fonction et répété plusieurs fois dans une même page ou dans un ensemble de pages est-il, si nécessaire, cohérent ?"
+                "Chaque lien avec un [intitulé visible](#intitule-visible) ayant la même fonction et répété plusieurs fois dans une même page ou dans un ensemble de pages est-il, si nécessaire, cohérent ?"
               ],
               "2": [
-                "Pour chaque lien avec un [nom accessible](#nom-accessible) ayant la même fonction et répété plusieurs fois dans une même page ou dans un ensemble de pages est-il, si nécessaire, cohérent ?"
+                "Chaque lien avec un [nom accessible](#nom-accessible) ayant la même fonction et répété plusieurs fois dans une même page ou dans un ensemble de pages est-il, si nécessaire, cohérent ?"
               ]
             },
             "technicalNote": [
-              "Le critère s’applique aux liens qui sont des instances répétées d’un même composant, c’est-à-dire les liens pour lesquels les utilisateurs peuvent s’appuyer sur des interactions précédentes pour les reconnaître. En évaluation, il faut évaluer en particulier les liens contenus dans les menus, pied de page, en-têtes, pagination etc. \r",
+              "Le critère s’applique aux liens qui sont des instances répétées d’un même composant, c’est-à-dire les liens pour lesquels les utilisateurs peuvent s’appuyer sur des interactions précédentes pour les reconnaître. En évaluation, il faut évaluer en particulier les liens contenus dans les menus, pied de page, en-têtes, pagination, etc. \r",
               "\r",
               "Le critère n’impose pas que tous les liens qui mènent vers la même destination aient des noms accessibles cohérents.\r",
               "\r",
@@ -1762,19 +1768,19 @@
             "title": "Chaque [composant d’interface](#composant-d-interface) est-il, si nécessaire, [compatible avec les technologies d’assistance](#compatible-avec-les-technologies-d-assistance) ?",
             "tests": {
               "1": [
-                "Chaque composant d’interface a-t-il un [rôle](#nom-role-valeur-parametrage-et-changements-d-etats) ?"
+                "Chaque composant d’interface a-t-il un [rôle](#nom-role-valeur-parametrage-et-changements-d-etat) ?"
               ],
               "2": [
-                "Chaque composant d’interface ayant un [rôle](#nom-role-valeur-parametrage-et-changements-d-etats), ce rôle est-il pertinent ?"
+                "Pour chaque composant d’interface ayant un [rôle](#nom-role-valeur-parametrage-et-changements-d-etat), ce rôle est-il pertinent ?"
               ],
               "3": [
                 "Chaque composant d’interface a-t-il un [nom accessible](#nom-accessible) ?"
               ],
               "4": [
-                "Chaque composant d’interface ayant un [nom accessible](#nom-accessible), ce nom est-il pertinent ?"
+                "Pour chaque composant d’interface ayant un [nom accessible](#nom-accessible), ce nom est-il pertinent ?"
               ],
               "5": [
-                "Chaque composant d’interface ayant une [description accessible](#description-accessible), cette description est-elle pertinente ?"
+                "Pour chaque composant d’interface ayant une [description accessible](#description-accessible), cette description est-elle pertinente ?"
               ],
               "6": [
                 "Chaque composant vérifie-t-il, si nécessaire, ces conditions ?",
@@ -1790,7 +1796,7 @@
               ]
             },
             "technicalNote": [
-              "Le nom et la description accessible des liens et les champs de formulaires sont évalués avec les critères des thématiques dédiées « Liens » et « Formulaires ».\r",
+              "Le nom et la description accessible des liens et les champs de formulaire sont évalués avec les critères des thématiques dédiées « Liens » et « Formulaires ».\r",
               "\r",
               "Le critère 7.1 implémente la notion de « compatible avec les technologies d’assistance » telle que définie par les WCAG, ainsi que le recours à WAI-ARIA pour rendre un composant ou une fonctionnalité accessible.\r",
               "\r",
@@ -1835,7 +1841,7 @@
         {
           "criterium": {
             "number": 2,
-            "title": "Pour chaque  [composant d’interface](#composant-d-interface) ayant un [intitulé visible](#intitule-visible) et un [nom accessible](#nom-accessible-de-lien), le nom accessible reprend au moins l’intitulé visible. Cette règle est-elle respectée (hors cas particuliers) ?",
+            "title": "Pour chaque [composant d’interface](#composant-d-interface) ayant un [intitulé visible](#intitule-visible) et un [nom accessible](#nom-accessible-de-lien), le nom accessible reprend au moins l’intitulé visible. Cette règle est-elle respectée (hors cas particuliers) ?",
             "tests": {
               "1": [
                 "Pour chaque composant d’interface ayant un intitulé visible et un nom accessible, le nom accessible reprend au moins l’intitulé visible. Cette règle est-elle respectée (hors cas particuliers) ?"
@@ -1851,21 +1857,21 @@
                 ]
               },
               "\r",
-              "Note : si l’intitulé visible représente une expression mathématique, les symboles mathématiques peuvent être repris littéralement pour servir de nom accessible (ex. : « A &gt; B »). Il est laissé à l’utilisateur le soin d’opérer la correspondance entre l’expression et ce qu’il doit épeler compte tenu de la connaissance qu’il a du fonctionnement de son logiciel de saisie vocale (« A plus grand que B » ou « A supérieur à B »)."
+              "**Note :** si l’intitulé visible représente une expression mathématique, les symboles mathématiques peuvent être repris littéralement pour servir de nom accessible (ex. : « A &gt; B »). Il est laissé à l’utilisateur le soin d’opérer la correspondance entre l’expression et ce qu’il doit épeler compte tenu de la connaissance qu’il a du fonctionnement de son logiciel de saisie vocale (« A plus grand que B » ou « A supérieur à B »)."
             ],
             "technicalNote": [
-              "La présence de l’intitulé visible dans le nom accessible pour les liens et les champs de formulaires est évaluée avec les critères des thématiques dédiées « Liens » et « Formulaires ».\r",
+              "La présence de l’intitulé visible dans le nom accessible pour les liens et les champs de formulaire est évaluée avec les critères des thématiques dédiées « Liens » et « Formulaires ».\r",
               "\r",
               "Lorsque l’intitulé visible est complété par une autre expression dans le nom accessible :\r",
               "\r",
               {
                 "ul": [
-                  "- WCAG insiste sur le placement de l’intitulé visible au début du nom accessible sans toutefois réserver l’exclusivité de cet emplacement ;\r",
-                  "- WCAG considère comme un cas d’échec une correspondance non exacte de la chaîne de caractères de l’intitulé visible au sein du nom accessible.\r"
+                  "- Les WCAG insistent sur le placement de l’intitulé visible au début du nom accessible sans toutefois réserver l’exclusivité de cet emplacement ;\r",
+                  "- Les WCAG considèrent comme un cas d’échec une correspondance non exacte de la chaîne de caractères de l’intitulé visible au sein du nom accessible.\r"
                 ]
               },
               "\r",
-              "Par exemple, si l’on considère l’intitulé visible « Commander maintenant » complété dans le nom accessible par l’expression « produit X», on peut avoir les différents cas suivants :\r",
+              "Par exemple, si l’on considère l’intitulé visible « Commander maintenant » complété dans le nom accessible par l’expression « produit X », on peut avoir les différents cas suivants :\r",
               "\r",
               {
                 "ul": [
@@ -1879,6 +1885,9 @@
               "EN301549-V4": "9.2.5.3",
               "WCAG": "2.5.3",
               "RAWEB1.1": [
+                "7.1.3"
+              ],
+              "C-RAWEB1.1": [
                 "7.1.3[C2]"
               ],
               "Techniques": [
@@ -1893,17 +1902,17 @@
         {
           "criterium": {
             "number": 3,
-            "title": "Chaque [composant d’interface](#composant-d-interface) ayant la même fonction et répété plusieurs fois dans une même page ou dans un [ensemble de pages](#ensemble-de-pages) est-il [cohérent](#noms-accessibles-et-intitules-visibles-coherents) ?",
+            "title": "Chaque [composant d’interface](#composant-d-interface) ayant la même fonction et répété plusieurs fois dans une même page ou dans un [ensemble de pages](#ensemble-de-pages) est-il [cohérent](#noms-accessibles-et-intitules-visibles-coherents) ?",
             "tests": {
               "1": [
-                "Pour chaque composant d’interface avec un [intitulé visible](#intitule-visible) ayant la même fonction et répété plusieurs fois dans une même page ou dans un ensemble de pages est-il cohérent ?"
+                "Chaque composant d’interface avec un [intitulé visible](#intitule-visible) ayant la même fonction et répété plusieurs fois dans une même page ou dans un ensemble de pages est-il cohérent ?"
               ],
               "2": [
-                "Pour chaque composant d’interface avec un [nom accessible](#nom-accessible) ayant la même fonction et répété plusieurs fois dans une même page ou dans un ensemble de pages est-il cohérent ?"
+                "Chaque composant d’interface avec un [nom accessible](#nom-accessible) ayant la même fonction et répété plusieurs fois dans une même page ou dans un ensemble de pages est-il cohérent ?"
               ]
             },
             "technicalNote": [
-              "La cohérence des intitulés et des noms accessibles pour les liens et les champs de formulaires est évaluée avec les critères des thématiques dédiées « Liens » et « Formulaires »."
+              "La cohérence des intitulés et des noms accessibles pour les liens et les champs de formulaire est évaluée avec les critères des thématiques dédiées « Liens » et « Formulaires »."
             ],
             "references": {
               "EN301549-V4": "9.3.2.4",
@@ -1938,7 +1947,7 @@
               "Le critère ne s’applique pas lorsque la fonctionnalité dépend de l’utilisation d’un gestionnaire d’événement sans équivalent universel ; par exemple, une application de dessin à main levée ne pourra pas être rendue contrôlable au clavier."
             ],
             "technicalNote": [
-              "Le recours à certaines technologies peut rendre la gestion du focus trop complexe ou trop instable pour ne reposer que sur la tabulation, les touches de direction et la touche entrée. Dans ce cas, la mise à disposition de raccourcis clavier peut être la seule solution pour rendre le composant utilisable.\r",
+              "Le recours à certaines technologies peut rendre la gestion du focus trop complexe ou trop instable pour ne reposer que sur la tabulation, les touches de direction et la touche <kbd>Entrée</kbd>. Dans ce cas, la mise à disposition de raccourcis clavier peut être la seule solution pour rendre le composant utilisable.\r",
               "\r",
               "Le critère ne peut être considéré comme conforme qu’à la condition que les raccourcis clavier utilisés soient correctement documentés, qu’ils soient fonctionnels et qu’ils respectent le <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#12.9\">critère 12.9</a>."
             ],
@@ -1984,7 +1993,7 @@
             "particularCases": [
               "Le critère ne s’applique pas lorsque le contenu additionnel est contrôlé par l’agent utilisateur (par exemple, attribut `title` ou validation native de formulaire) ou correspond à une fenêtre modale conforme au [motif de conception](#motif-de-conception) WAI-ARIA `dialog`.\r",
               "\r",
-              "Le test 7.5.1 ne s’applique pas lorsque le contenu additionnel lorsque le contenu additionnel ne masque pas ou ne remplace pas un contenu porteur d’information."
+              "Le test 7.5.1 ne s’applique pas lorsque le contenu additionnel ne masque pas ou ne remplace pas un contenu porteur d’information."
             ],
             "references": {
               "EN301549-V4": "9.1.4.13",
@@ -2074,7 +2083,7 @@
             "title": "Pour chaque [changement de contexte](#changement-de-contexte) initié au changement de paramètre d’un [composant d’interface](#composant-d-interface), l’utilisateur est-il averti ou en a-t-il le contrôle ?",
             "tests": {
               "1": [
-                "Chaque changement de contexte au changement de paramètre d’un composant d’interface, vérifie-t-il une de ces conditions ?",
+                "Chaque changement de contexte au changement de paramètre d’un composant d’interface vérifie-t-il une de ces conditions ?",
                 "L’utilisateur est averti par un texte de l’action et du type de changement avant son déclenchement.",
                 "Le changement de contexte est initié par un bouton (input de type `submit`, `button` ou `image` ou élément `<button>`) explicite.",
                 "Le changement de contexte est initié par un lien explicite."
@@ -2102,7 +2111,7 @@
             "title": "Pour chaque [contrôle à bascule](#controle-a-bascule), son état est-il accessible aux technologies d’assistance sans avoir à l’activer ?",
             "tests": {
               "1": [
-                "Chaque contrôle à bascule, vérifie-t-il ces conditions ?",
+                "Chaque contrôle à bascule vérifie-t-il ces conditions ?",
                 "Son état est accessible aux technologies d’assistance sans avoir à l’activer.",
                 "Son état est correctement restitué par les technologies d’assistance sans avoir à l’activer."
               ]
@@ -2116,7 +2125,7 @@
         {
           "criterium": {
             "number": 10,
-            "title": "Pour chaque [contrôle à bascule](#controle-a-bascule), chacun de ses états est-il déterminable visuellement ?",
+            "title": "Pour chaque [contrôle à bascule](#controle-a-bascule), chacun de ses états est-il déterminable visuellement ?",
             "tests": {
               "1": [
                 "Pour chaque contrôle à bascule, chacun de ses états est-il déterminable visuellement ?"
@@ -2250,11 +2259,11 @@
             "title": "Dans chaque page web, les changements du [sens de lecture](#sens-de-lecture) sont-ils signalés ?",
             "tests": {
               "1": [
-                "Dans chaque page web, chaque texte dont le sens de lecture est différent du sens de lecture par défaut est contenu dans un élément possédant un attribut `dir` ?"
+                "Dans chaque page web, chaque texte dont le sens de lecture est différent du sens de lecture par défaut est-il contenu dans un élément possédant un attribut `dir` ?"
               ],
               "2": [
                 "Dans chaque page web, chaque changement du sens de lecture (attribut `dir`) vérifie-t-il ces conditions ?",
-                "La valeur de l’attribut `dir` est conforme (`rtl` ou `ltr`)",
+                "La valeur de l’attribut `dir` est conforme (`rtl` ou `ltr`).",
                 "La valeur de l’attribut `dir` est pertinente."
               ]
             },
@@ -2298,7 +2307,7 @@
             "title": "Pour chaque page web ayant un [titre de page](#titre-de-page), ce titre est-il pertinent ?",
             "tests": {
               "1": [
-                "Pour chaque page web ayant un titre de page (élément `<title>`), le contenu de cette élément est-il pertinent ?"
+                "Pour chaque page web ayant un titre de page (élément `<title>`), le contenu de cet élément est-il pertinent ?"
               ]
             },
             "references": {
@@ -2329,7 +2338,7 @@
             "title": "Dans chaque page web, chaque [passage de texte constituant un titre](#passage-de-texte-constituant-un-titre) est-il correctement structuré ?",
             "tests": {
               "1": [
-                "Dans chaque page web, chaque passage de texte constituant un titre a un [rôle calculé](#role-calcule) de titre (`heading`) ?"
+                "Dans chaque page web, chaque passage de texte constituant un titre a-t-il un [rôle calculé](#role-calcule) de titre (`heading`) ?"
               ],
               "2": [
                 "Dans chaque page web, la hiérarchie entre les [titres balisés](#titre) est-elle pertinente ?"
@@ -2380,7 +2389,7 @@
               "1": [
                 "Dans chaque page web, les zones principales de la page constituant la structure du document vérifient-elles ces conditions ?",
                 "L’élément contenant la [zone d’en-tête de la page](#zone-d-en-tete) est identifié par un [landmark](#landmarks) `banner`.",
-                "Les éléments contenant les [zones de navigation principales et secondaires](#menu-et-barre-de-navigation) sont identifiées par un landmark `navigation`.",
+                "Les éléments contenant les [zones de navigation principales et secondaires](#menu-et-barre-de-navigation) sont identifiés par un landmark `navigation`.",
                 "L’élément contenant la [zone de moteur de recherche](#moteur-de-recherche-interne-a-un-site-web) est identifié par un landmark `search`.",
                 "L’élément contenant la [zone de contenu principal](#zone-de-contenu-principal) est identifié par un landmark `main`.",
                 "L’élément contenant la [zone de pied de page](#zone-de-pied-de-page) est identifié par un landmark `contentinfo`."
@@ -2393,10 +2402,10 @@
                 "Les éléments identifiés par un landmark `navigation` sont réservés à la structuration des [zones de navigation principales et secondaires](#menu-et-barre-de-navigation)."
               ],
               "3": [
-                "L’élément `<header>` dépourvu de l’attribut WAI-ARIA `role`, utilisé pour structurer la [zone d’en-tête de la page](#zone-d-en-tete), est imbriqué dans un élément ayant un [rôle calculé](#role-calcule) différent de `article`, `complementary`, `main`, `navigation` et  `section`. Cette règle est-elle respectée ?"
+                "L’élément `<header>` dépourvu de l’attribut WAI-ARIA `role`, utilisé pour structurer la [zone d’en-tête de la page](#zone-d-en-tete), est imbriqué dans un élément ayant un [rôle calculé](#role-calcule) différent de `article`, `complementary`, `main`, `navigation` et `section`. Cette règle est-elle respectée ?"
               ],
               "4": [
-                "L’élément `<footer>` dépourvu de l’attribut WAI-ARIA `role`, utilisé pour structurer la [zone de pied de page](#zone-de-pied-de-page), est imbriqué dans un élément ayant un [rôle calculé](#role-calcule) différent de  `article`, `complementary`, `main`, `navigation` et  `section`. Cette règle est-elle respectée ?"
+                "L’élément `<footer>` dépourvu de l’attribut WAI-ARIA `role`, utilisé pour structurer la [zone de pied de page](#zone-de-pied-de-page), est imbriqué dans un élément ayant un [rôle calculé](#role-calcule) différent de `article`, `complementary`, `main`, `navigation` et `section`. Cette règle est-elle respectée ?"
               ]
             },
             "references": {
@@ -2510,7 +2519,7 @@
         {
           "criterium": {
             "number": 1,
-            "title": "Dans le site web, des [feuilles de styles](#feuille-de-style) sont-elles utilisées pour contrôler la [présentation de l’information](#presentation-de-l-information) ?",
+            "title": "Dans le site web, des [feuilles de style](#feuille-de-style) sont-elles utilisées pour contrôler la [présentation de l’information](#presentation-de-l-information) ?",
             "tests": {
               "1": [
                 "Dans chaque page web, les éléments servant à la présentation de l’information ne doivent pas être présents dans le code source généré des pages. Cette règle est-elle respectée ?"
@@ -2602,7 +2611,8 @@
             "references": {
               "EN301549-V4": "9.1.3.2",
               "WCAG": "1.3.2",
-              "RAWEB1.1": "10.8.1[C1]",
+              "RAWEB1.1": "10.8.1",
+              "C-RAWEB1.1": "10.8.1[C1]",
               "Techniques": [
                 "G57"
               ]
@@ -2633,7 +2643,7 @@
         {
           "criterium": {
             "number": 6,
-            "title": "Dans chaque page web, les [instructions données pour comprendre ou utiliser le contenu](#instruction-pour-comprendre-ou-utiliser-le-contenu) ne doivent pas reposer uniquement sur une [caractéristique sensorielle](#caracteristiques-sensorielles). Cette règle est-elle respectée ?",
+            "title": "Dans chaque page web, les [instructions données pour comprendre ou utiliser le contenu](#instruction-pour-comprendre-ou-utiliser-le-contenu) ne doivent pas reposer uniquement sur une [caractéristique sensorielle](#caracteristiques-sensorielles). Cette règle est-elle respectée ?",
             "tests": {
               "1": [
                 "Pour chaque instruction donnée dans un texte qui repose sur une caractéristique sensorielle, l’instruction est accompagnée d’une méthode alternative qui ne repose pas uniquement sur une caractéristique sensorielle. Cette règle est-elle respectée ?"
@@ -2834,7 +2844,7 @@
                 ]
               },
               "\r",
-              "Note : la majorité des navigateurs sur les systèmes d’exploitation sur mobile (Android, iOS) ne gère pas correctement la redistribution en cas de zoom. Dans ce contexte, le critère sera considéré comme non applicable sur ces environnements."
+              "**Note :** la majorité des navigateurs sur les systèmes d’exploitation sur mobile (Android, iOS) ne gère pas correctement la redistribution en cas de zoom. Dans ce contexte, le critère sera considéré comme non applicable sur ces environnements."
             ],
             "technicalNote": [
               "Lorsqu’il est ici question de pixel, il s’agit du [pixel CSS tel que défini par le W3C](https://www.w3.org/TR/css3-values/)."
@@ -2865,7 +2875,7 @@
             "title": "Chaque [cible](#cible) a-t-elle une taille suffisante pour tout dispositif de pointage (hors cas particuliers) ?",
             "tests": {
               "1": [
-                "La taille de la cible est d’au moins 24 par 24 pixels CSS pour tout dispositif de pointage (hors cas particuliers) ?"
+                "La taille de la cible est-elle d’au moins 24 par 24 pixels CSS pour tout dispositif de pointage (hors cas particuliers) ?"
               ]
             },
             "particularCases": [
@@ -2900,11 +2910,26 @@
             "title": "Pour chaque page web, les préférences de présentation de l’utilisateur ne sont pas bloquées. Cette règle est-elle respectée (hors cas particuliers) ?",
             "tests": {
               "1": [
-                "Chaque page web vérifie-t-elle ces conditions ?",
+                "Chaque page web vérifie-t-elle ces conditions (hors cas particuliers) ?",
                 "La page web ne bloque pas l’application des préférences de l’utilisateur, pour les fonctionnalités d’accessibilité documentées par l’agent utilisateur.",
                 "La page ne surcharge pas explicitement les préférences de l’utilisateur, pour les fonctionnalités d’accessibilité documentées par l’agent utilisateur."
               ]
             },
+            "particularCases": [
+              "Le critère ne s’applique pas : \r",
+              "\r",
+              {
+                "ul": [
+                  "- aux propriétés de présentation gérées par les styles natifs du navigateur sans aucune modification par l’auteur ;\r",
+                  "- lorsqu’une propriété de présentation spécifique est [essentielle](#essentiel)."
+                ]
+              }
+            ],
+            "technicalNote": [
+              "Le critère demande de vérifier que les préférences de l’utilisateur ne soient pas bloquées ou surchargées par la page web. Cependant, le critère n’impose pas la prise en charge des préférences de l’utilisateur définies au niveau du navigateur. \r",
+              "\r",
+              "Par exemple, un utilisateur a paramétré son navigateur pour appliquer un thème sombre automatiquement aux sites web. Si le site web n’a pas intégré de feuille de style dédiée au thème sombre, aucun thème sombre ne s’appliquera. Pour autant, la page ne bloque pas les préférences de l’utilisateur. Le critère est conforme pour ce cas."
+            ],
             "references": {
               "EN301549-V4": 9.7,
               "RAWEB1.1": "N/A"
@@ -2930,7 +2955,7 @@
                 "Un bouton adjacent lui fournit un intitulé visible."
               ],
               "2": [
-                "Chaque champ de formulaire dont l’intitulé visible est fourni par l’attribut `title`, le contexte visible permet-il de déduire la nature de la saisie attendue ?"
+                "Pour chaque champ de formulaire dont l’intitulé visible est fourni par l’attribut `title`, le contexte visible permet-il de déduire la nature de la saisie attendue ?"
               ]
             },
             "references": {
@@ -2954,7 +2979,7 @@
               ]
             },
             "technicalNote": [
-              "Lorsque le nom accessible d’un champ est fourni par un contenu possédant un ou plusieurs éléments non textuels porteurs d’informations (par exemple, image `<img>` ou `<svg>`), la présence et la pertinence du nom accessible sont conditionnées par la présence et la pertinence du nom accessible de ces éléments. Dans ces cas, se reporter aux critères de la thématique Images pour déterminer les tests à réaliser. Les erreurs relatives à des images porteuses d’informations contenues dans des noms accessibles de champs de formulaires sont à évaluer dans la thématique « Formulaires ».\r",
+              "Lorsque le nom accessible d’un champ est fourni par un contenu possédant un ou plusieurs éléments non textuels porteurs d’informations (par exemple, image `<img>` ou `<svg>`), la présence et la pertinence du nom accessible sont conditionnées par la présence et la pertinence du nom accessible de ces éléments. Dans ces cas, se reporter aux critères de la thématique Images pour déterminer les tests à réaliser. Les erreurs relatives à des images porteuses d’informations contenues dans des noms accessibles de champs de formulaire sont à évaluer dans la thématique « Formulaires ».\r",
               "\r",
               "La liaison de plusieurs éléments `<label>` à un même champ de formulaire n’est pas problématique sur presque l’ensemble de l’environnement de tests, c’est la concaténation des textes des différents labels reliés qui constitue le nom accessible. Cette implémentation est toutefois à éviter pour les éléments `<select>` pour lesquels des défauts de restitution ont été constatés avec certaines combinaisons de l’environnement de test."
             ],
@@ -2962,6 +2987,10 @@
               "WCAG": "4.1.2",
               "EN301549-V4": "9.4.1.2",
               "RAWEB1.1": [
+                "11.1.1",
+                "11.1.2"
+              ],
+              "C-RAWEB1.1": [
                 "11.1.1[C1]",
                 "11.1.1[C2]",
                 "11.1.1[C3]",
@@ -2997,7 +3026,7 @@
               ]
             },
             "technicalNote": [
-              "Lorsque le nom accessible d’un champ est fourni par un contenu possédant un ou plusieurs éléments non textuels porteurs d’informations (par exemple, image `<img>` ou `<svg>`), la présence et la pertinence du nom accessible sont conditionnées par la présence et la pertinence du nom accessible de ces éléments. Dans ces cas, la thématique « Images » fournit les tests à réaliser pour évaluer leur nom accessible. Les erreurs relatives à des images porteuses d’informations contenues dans des noms accessibles de champs de formulaires sont à évaluer dans la thématique « Formulaires »."
+              "Lorsque le nom accessible d’un champ est fourni par un contenu possédant un ou plusieurs éléments non textuels porteurs d’informations (par exemple, image `<img>` ou `<svg>`), la présence et la pertinence du nom accessible sont conditionnées par la présence et la pertinence du nom accessible de ces éléments. Dans ces cas, la thématique « Images » fournit les tests à réaliser pour évaluer leur nom accessible. Les erreurs relatives à des images porteuses d’informations contenues dans des noms accessibles de champs de formulaire sont à évaluer dans la thématique « Formulaires »."
             ],
             "references": {
               "WCAG": "2.4.6",
@@ -3027,19 +3056,19 @@
                 ]
               },
               "\r",
-              "Note : si l’intitulé visible représente une expression mathématique, les symboles mathématiques peuvent être repris littéralement pour servir de nom accessible (ex. : « A &gt; B »). Il est laissé à l’utilisateur le soin d’opérer la correspondance entre l’expression et ce qu’il doit épeler compte tenu de la connaissance qu’il a du fonctionnement de son logiciel de saisie vocale (« A plus grand que B » ou « A supérieur à B »)."
+              "**Note :** si l’intitulé visible représente une expression mathématique, les symboles mathématiques peuvent être repris littéralement pour servir de nom accessible (ex. : « A &gt; B »). Il est laissé à l’utilisateur le soin d’opérer la correspondance entre l’expression et ce qu’il doit épeler compte tenu de la connaissance qu’il a du fonctionnement de son logiciel de saisie vocale (« A plus grand que B » ou « A supérieur à B »)."
             ],
             "technicalNote": [
               "Lorsque l’intitulé visible est complété par une autre expression dans le nom accessible :\r",
               "\r",
               {
                 "ul": [
-                  "- WCAG insiste sur le placement de l’intitulé visible au début du nom accessible sans toutefois réserver l’exclusivité de cet emplacement ;\r",
-                  "- WCAG considère comme un cas d’échec une correspondance non exacte de la chaîne de caractères de l’intitulé visible au sein du nom accessible.\r"
+                  "- Les WCAG insistent sur le placement de l’intitulé visible au début du nom accessible sans toutefois réserver l’exclusivité de cet emplacement ;\r",
+                  "- Les WCAG considèrent comme un cas d’échec une correspondance non exacte de la chaîne de caractères de l’intitulé visible au sein du nom accessible.\r"
                 ]
               },
               "\r",
-              "Par exemple, si l’on considère l’intitulé visible « Commander maintenant » complété dans le nom accessible par l’expression « produit X», on peut avoir les différents cas suivants :\r",
+              "Par exemple, si l’on considère l’intitulé visible « Commander maintenant » complété dans le nom accessible par l’expression « produit X », on peut avoir les différents cas suivants :\r",
               "\r",
               {
                 "ul": [
@@ -3071,12 +3100,12 @@
                 "Chaque intitulé visible et son champ associé sont-ils accolés ?"
               ],
               "2": [
-                "Chaque intitulé visible accolé à un champ (à l’exception des cases à cocher, bouton radio ou éléments ayant un attribut WAI-ARIA `role=\"checkbox\"`, `role=\"radio\"` ou `role=\"switch\"`), vérifie-t-il ces conditions (hors cas particuliers) ?",
+                "Chaque intitulé visible accolé à un champ (à l’exception des cases à cocher, bouton radio ou éléments ayant un attribut WAI-ARIA `role=\"checkbox\"`, `role=\"radio\"` ou `role=\"switch\"`) vérifie-t-il ces conditions (hors cas particuliers) ?",
                 "L’intitulé visible est visuellement accolé immédiatement au-dessus ou à gauche du champ de formulaire lorsque le sens de lecture de la langue de l’intitulé est de gauche à droite.",
                 "L’intitulé visible est visuellement accolé immédiatement au-dessus ou à droite du champ de formulaire lorsque le sens de lecture de la langue de l’intitulé est de droite à gauche."
               ],
               "3": [
-                "Chaque intitulé visible accolé à un champ de type `checkbox` ou `radio` ou à un élément ayant un attribut WAI-ARIA `role=\"checkbox\"`, `role=\"radio\"` ou `role=\"switch\"`, vérifie-t-il ces conditions (hors cas particuliers) ?",
+                "Chaque intitulé visible accolé à un champ de type `checkbox` ou `radio` ou à un élément ayant un attribut WAI-ARIA `role=\"checkbox\"`, `role=\"radio\"` ou `role=\"switch\"` vérifie-t-il ces conditions (hors cas particuliers) ?",
                 "L’intitulé visible est visuellement accolé immédiatement au-dessous ou à droite du champ de formulaire lorsque le sens de lecture de la langue de l’intitulé est de gauche à droite.",
                 "L’intitulé visible est visuellement accolé immédiatement au-dessous ou à gauche du champ de formulaire lorsque le sens de lecture de la langue de l’intitulé est de droite à gauche."
               ]
@@ -3139,7 +3168,9 @@
               ]
             },
             "technicalNote": [
-              "#### Notes techniques"
+              "Les regroupements de champs peuvent utiliser d’autres méthodes qui associent l’information du regroupement directement dans le nom accessible ou dans la description accessible des champs. Dans ce cas, le regroupement de champs devient inutile puisque les noms accessibles des champs sont suffisamment pertinents. Le critère ne s’applique pas.\r",
+              "\r",
+              "Lorsque le formulaire est constitué d’un seul bloc d’informations de même nature (l’identité et l’adresse de l’utilisateur, par exemple) ou d’un champ unique (un moteur de recherche, par exemple), le regroupement des champs n’est pas obligatoire."
             ],
             "references": {
               "WCAG": "1.3.1",
@@ -3161,7 +3192,7 @@
                 "Chaque regroupement de champs de même nature a-t-il un nom accessible ?"
               ],
               "2": [
-                "Chaque regroupement de champs de même nature ayant un nom accessible sans [intitulé visible](#intitule-visible), le contexte visible permet-il de déduire la nature des saisies attendues ?"
+                "Pour chaque regroupement de champs de même nature ayant un nom accessible sans [intitulé visible](#intitule-visible), le contexte visible permet-il de déduire la nature des saisies attendues ?"
               ]
             },
             "references": {
@@ -3199,7 +3230,7 @@
             "title": "Dans chaque [formulaire](#formulaire), les [items de même nature d’une liste de choix](#items-de-meme-nature-d-une-liste-de-choix) sont-ils regroupés de manière pertinente ?",
             "tests": {
               "1": [
-                "Pour chaque élément `<select>`, les items de même nature d’une liste de choix sont-ils regroupés avec un élément `<optgroup>`, si nécessaire ?"
+                "Pour chaque élément `<select>`, les items de même nature d’une liste de choix sont-ils regroupés au sein d’un élément `<optgroup>`, si nécessaire ?"
               ],
               "2": [
                 "Dans chaque élément `<select>`, chaque élément `<optgroup>` possède-t-il un attribut `label` ?"
@@ -3306,7 +3337,7 @@
                 "Pour chaque bouton de type image (`<input type=\"image\"/>`) ayant un nom accessible, ce nom accessible est-il pertinent ?"
               ],
               "2": [
-                "Pour chaque image bouton de type image (`<input type=\"image\"/>`) utilisé comme CAPTCHA ou comme image-test, ayant un nom accessible, ce nom accessible est-il pertinent ?"
+                "Pour chaque image bouton de type image (`<input type=\"image\"/>`) utilisé comme CAPTCHA ou comme image-test, ayant un nom accessible, ce nom accessible est-il pertinent ?"
               ]
             },
             "references": {
@@ -3342,19 +3373,19 @@
                 ]
               },
               "\r",
-              "Note : si l’intitulé visible représente une expression mathématique, les symboles mathématiques peuvent être repris littéralement pour servir de nom accessible (ex. : « A &gt; B »). Il est laissé à l’utilisateur le soin d’opérer la correspondance entre l’expression et ce qu’il doit épeler compte tenu de la connaissance qu’il a du fonctionnement de son logiciel de saisie vocale (« A plus grand que B » ou « A supérieur à B »)."
+              "**Note :** si l’intitulé visible représente une expression mathématique, les symboles mathématiques peuvent être repris littéralement pour servir de nom accessible (ex. : « A &gt; B »). Il est laissé à l’utilisateur le soin d’opérer la correspondance entre l’expression et ce qu’il doit épeler compte tenu de la connaissance qu’il a du fonctionnement de son logiciel de saisie vocale (« A plus grand que B » ou « A supérieur à B »)."
             ],
             "technicalNote": [
               "Lorsque l’intitulé visible est complété par une autre expression dans le nom accessible :\r",
               "\r",
               {
                 "ul": [
-                  "- WCAG insiste sur le placement de l’intitulé visible au début du nom accessible sans toutefois réserver l’exclusivité de cet emplacement ;\r",
-                  "- WCAG considère comme un cas d’échec une correspondance non exacte de la chaîne de caractères de l’intitulé visible au sein du nom accessible.\r"
+                  "- Les WCAG insistent sur le placement de l’intitulé visible au début du nom accessible sans toutefois réserver l’exclusivité de cet emplacement ;\r",
+                  "- Les WCAG considèrent comme un cas d’échec une correspondance non exacte de la chaîne de caractères de l’intitulé visible au sein du nom accessible.\r"
                 ]
               },
               "\r",
-              "Par exemple, si l’on considère l’intitulé visible « Commander maintenant » complété dans le nom accessible par l’expression « produit X», on peut avoir les différents cas suivants :\r",
+              "Par exemple, si l’on considère l’intitulé visible « Commander maintenant » complété dans le nom accessible par l’expression « produit X », on peut avoir les différents cas suivants :\r",
               "\r",
               {
                 "ul": [
@@ -3469,7 +3500,7 @@
               ]
             },
             "technicalNote": [
-              "Certains types de contrôles en HTML5 proposent des messages d’aide à la saisie automatique : par exemple le type `email` affiche un message du type « veuillez saisir une adresse e-mail valide » dans le cas où l’adresse e-mail saisie ne correspond pas au format attendu. Ces messages sont personnalisables via l’API Constraint Validation, ce qui permet de personnaliser les messages d’erreur et de valider le critère. L’attribut `pattern` permet d’effectuer automatiquement des contrôles de format (via des expressions régulières) et affiche un message d’aide personnalisable via l’attribut `title` : ce dispositif valide également le critère."
+              "Certains types de contrôles en HTML5 proposent des messages d’aide à la saisie automatique : par exemple le type `email` affiche un message du type « veuillez saisir une adresse de courriel valide » dans le cas où l’adresse de courriel saisie ne correspond pas au format attendu. Ces messages sont personnalisables via l’API Constraint Validation, ce qui permet de personnaliser les messages d’erreur et de valider le critère. L’attribut `pattern` permet d’effectuer automatiquement des contrôles de format (via des expressions régulières) et affiche un message d’aide personnalisable via l’attribut `title` : ce dispositif valide également le critère."
             ],
             "references": {
               "WCAG": "3.3.3",
@@ -3541,7 +3572,7 @@
             "tests": {
               "1": [
                 "Pour chaque formulaire dont la validation a des conséquences financières ou juridiques, la saisie des données vérifie-t-elle une de ces conditions ?",
-                "L’utilisateur peut [modifier ou annuler les données et les actions effectuées](#modifier-ou-annuler-les-donnees-et-les-actions-effectues) sur ces données (si un délai existe, il est défini explicitement dans la page).",
+                "L’utilisateur peut [modifier ou annuler les données et les actions effectuées](#modifier-ou-annuler-les-donnees-et-les-actions-effectuees) sur ces données (si un délai existe, il est défini explicitement dans la page).",
                 "Un mécanisme contrôle les données saisies et l’utilisateur peut vérifier et corriger les erreurs identifiées avant la validation du formulaire.",
                 "Un mécanisme permet à l’utilisateur de revoir les données saisies, de les corriger et de confirmer explicitement la validation du formulaire."
               ],
@@ -3553,7 +3584,7 @@
               ],
               "3": [
                 "Pour chaque formulaire qui soumet des réponses à un test ou à un examen, la saisie des données vérifie-t-elle une de ces conditions ?",
-                "L’utilisateur peut [modifier ou annuler les données et les actions effectuées](#modifier-ou-annuler-les-donnees-et-les-actions-effectues) sur ces données (si un délai existe, il est défini explicitement dans la page).",
+                "L’utilisateur peut [modifier ou annuler les données et les actions effectuées](#modifier-ou-annuler-les-donnees-et-les-actions-effectuees) sur ces données (si un délai existe, il est défini explicitement dans la page).",
                 "Un mécanisme contrôle les données saisies et l’utilisateur peut vérifier et corriger les erreurs identifiées avant la validation du formulaire.",
                 "Un mécanisme permet à l’utilisateur de revoir les données saisies, de les corriger et de confirmer explicitement la validation du formulaire."
               ]
@@ -3577,11 +3608,11 @@
         {
           "criterium": {
             "number": 21,
-            "title": "Chaque [champ de saisie](#champ-de-saisie-de-formulaire) dont l’objet se rapporte à une information concernant l’utilisateur  est-il correctement identifié ?",
+            "title": "Chaque [champ de saisie](#champ-de-saisie-de-formulaire) dont l’objet se rapporte à une information concernant l’utilisateur est-il correctement identifié ?",
             "tests": {
               "1": [
                 "Chaque champ de formulaire dont l’objet se rapporte à une information concernant l’utilisateur vérifie-t-il ces conditions ?",
-                "Le champ de formulaire possède un attribut `autocomplete `;",
+                "Le champ de formulaire possède un attribut `autocomplete`.",
                 "L’attribut `autocomplete` est pourvu d’une valeur présente dans la liste des valeurs possibles pour l’attribut `autocomplete` associé à un champ de formulaire.",
                 "La valeur indiquée pour l’attribut `autocomplete` est pertinente au regard du type d’information attendu."
               ]
@@ -3750,17 +3781,17 @@
             "title": "Dans chaque [ensemble de pages](#ensemble-de-pages), les [mécanismes de navigation répétés](#mecanisme-de-navigation-repete) sont-ils présentés dans le même ordre relatif dans la présentation et le code source (hors cas particuliers) ?",
             "tests": {
               "1": [
-                "Dans chaque ensemble de pages, le [menu et les barres de navigation](#menu-et-barre-de-navigation) respectent-ils ces conditions (hors cas particuliers) ?",
+                "Dans chaque ensemble de pages, le [menu et les barres de navigation](#menu-et-barre-de-navigation) respectent-ils ces conditions (hors cas particuliers) ?",
                 "Le menu et les barres de navigation se présentent toujours dans le même ordre relatif dans la présentation.",
                 "Le menu et les barres de navigation se présentent toujours dans le même ordre relatif dans le code source."
               ],
               "2": [
-                "Dans chaque ensemble de pages, la fonctionnalité vers [la page « plan du site »](#page-plan-du-site) respecte-t-elle ces conditions ?",
+                "Dans chaque ensemble de pages, la fonctionnalité vers [la page « plan du site »](#page-plan-du-site) respecte-t-elle ces conditions ?",
                 "La fonctionnalité se présente toujours dans le même ordre relatif dans la présentation.",
                 "La fonctionnalité se présente toujours dans le même ordre relatif dans le code source."
               ],
               "3": [
-                "Dans chaque ensemble de pages, [le moteur de recherche](#moteur-de-recherche-interne-a-un-site-web) respecte-t-il ces conditions ?",
+                "Dans chaque ensemble de pages, [le moteur de recherche](#moteur-de-recherche-interne-a-un-site-web) respecte-t-il ces conditions ?",
                 "Le moteur de recherche se présente toujours dans le même ordre relatif dans la présentation.",
                 "Le moteur de recherche se présente toujours dans le même ordre relatif dans le code source."
               ],
@@ -3770,7 +3801,7 @@
                 "Le lien d’évitement ou d’accès rapide se présente toujours dans le même ordre relatif dans le code source."
               ],
               "5": [
-                "Dans chaque ensemble de pages, les mécanismes de navigation répétés non couverts par les tests précédents, sont-ils présentés dans le même ordre relatif dans la présentation et le code source (hors cas particuliers) ?",
+                "Dans chaque ensemble de pages, les mécanismes de navigation répétés non couverts par les tests précédents sont-ils présentés dans le même ordre relatif dans la présentation et le code source (hors cas particuliers) ?",
                 "Le mécanisme se présente toujours dans le même ordre relatif dans la présentation.",
                 "Le mécanisme se présente toujours dans le même ordre relatif dans le code source."
               ],
@@ -3787,7 +3818,7 @@
                 "ul": [
                   "- la page est la page d’accueil ;\r",
                   "- le site web est constitué d’une seule page ;\r",
-                  "- le changement fait suite à une modification (zoom, orientation, …) initiée par l’utilisateur."
+                  "- le changement fait suite à une modification (zoom, orientation…) initiée par l’utilisateur."
                 ]
               }
             ],
@@ -3819,7 +3850,7 @@
                   "- la page ne possède pas de mécanisme d’aide ;\r",
                   "- la page est la page d’accueil ;\r",
                   "- le site web est constitué d’une seule page ;\r",
-                  "- le changement fait suite à une modification (zoom, orientation, …) initiée par l’utilisateur."
+                  "- le changement fait suite à une modification (zoom, orientation…) initiée par l’utilisateur."
                 ]
               }
             ],
@@ -3875,7 +3906,7 @@
                 "Dans chaque page web, l’ordre de tabulation dans le contenu est-il cohérent ?"
               ],
               "2": [
-                "Pour chaque évènement qui met à jour ou insère un contenu, l’ordre de tabulation reste-t-il cohérent ?"
+                "Pour chaque événement qui met à jour ou insère un contenu, l’ordre de tabulation reste-t-il cohérent ?"
               ]
             },
             "references": {
@@ -3973,7 +4004,7 @@
               "\r",
               {
                 "ul": [
-                  "- Lorsque la limite de temps fait partie d’un évènement qui se déroule en temps réel (par exemple, une enchère), et qu’aucune alternative ne peut être mise en place.\r",
+                  "- Lorsque la limite de temps fait partie d’un événement qui se déroule en temps réel (par exemple, une enchère), et qu’aucune alternative ne peut être mise en place.\r",
                   "- Lorsque la limite de temps est [essentielle](#essentiel), notamment lorsqu’elle ne pourrait pas être supprimée sans changer fondamentalement le contenu ou les fonctionnalités liées au contenu.\r",
                   "- Lorsque la limite de temps est de vingt heures, au moins (pour un élément `<meta>`, valeur de `content` supérieure ou égale à `72 000`).\r",
                   "- Lorsque la limite de temps est liée à des questions de sécurité (par exemple, les codes à usage unique dans le cadre des authentifications à deux facteurs). \r",
@@ -4024,7 +4055,7 @@
               }
             ],
             "technicalNote": [
-              "Ce critère est soumis au [principe de non-interférence](./methodo-test.html#principe-de-non-interférence).\r",
+              "Ce critère est soumis au [principe de non-interférence](./methodo-test.html#principe-de-non-interference).\r",
               "\r",
               "L’arrêt ou la mise en pause d’une mise à jour de contenu au moyen du survol ou de la prise de focus (par exemple, l’effet est suspendu uniquement pendant la prise de focus) n’est pas considéré comme un procédé conforme. \r",
               "\r",
@@ -4065,12 +4096,12 @@
                   "- a une durée inférieure ou égale à 5 secondes ; \r",
                   "- concerne un contenu qui n’est pas présenté en parallèle d’autres contenus (par exemple, une publicité animée présentée en plein écran pendant 15 secondes, sans contenus présentés en parallèle) ;\r",
                   "- est un élément [essentiel](#essentiel) au bon déroulement ou à la compréhension d’une fonctionnalité ;\r",
-                  "- fait partie intégrante du composant et il n’est pas possible d’en donner le contrôle à l’utilisateur, par exemple une barre de progression (ou <em lang=\"en\">loader</em>) dont la fonction est d’indiquer par un mouvement la progression d’un évènement comme un téléchargement."
+                  "- fait partie intégrante du composant et il n’est pas possible d’en donner le contrôle à l’utilisateur, par exemple une barre de progression (ou <em lang=\"en\">loader</em>) dont la fonction est d’indiquer par un mouvement la progression d’un événement comme un téléchargement."
                 ]
               }
             ],
             "technicalNote": [
-              "Ce critère est soumis au [principe de non-interférence](./methodo-test.html#principe-de-non-interférence).\r",
+              "Ce critère est soumis au [principe de non-interférence](./methodo-test.html#principe-de-non-interference).\r",
               "\r",
               "Si un clignotement se produit à une fréquence supérieure à 3 fois par seconde, il est considéré comme un flash, le <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#13.4\">critère 13.4</a> est alors également concerné.\r",
               "\r",
@@ -4106,17 +4137,17 @@
               "1": [
                 "Dans chaque page web, chaque image ou élément multimédia (élément `<video>`, élément `<img>`, élément `<svg>`, élément `<canvas>`, élément `<embed>` ou élément `<object>`) qui provoque un changement brusque de luminosité ou un effet de flash vérifie-t-il une de ces conditions ?",
                 "La fréquence de l’effet est inférieure ou égale à 3 par seconde.",
-                "La surface totale cumulée des effets est inférieure ou égale à 21824 pixels."
+                "La surface totale cumulée des effets est inférieure ou égale à 21 824 pixels."
               ],
               "2": [
                 "Dans chaque page web, chaque script qui provoque un changement brusque de luminosité ou un effet de flash vérifie-t-il une de ces conditions ?",
                 "La fréquence de l’effet est inférieure ou égale à 3 par seconde.",
-                "La surface totale cumulée des effets est inférieure ou égale à 21824 pixels."
+                "La surface totale cumulée des effets est inférieure ou égale à 21 824 pixels."
               ],
               "3": [
                 "Dans chaque page web, chaque mise en forme CSS qui provoque un changement brusque de luminosité ou un effet de flash] vérifie-t-il une de ces conditions ?",
                 "La fréquence de l’effet est inférieure ou égale à 3 par seconde.",
-                "La surface totale cumulée des effets est inférieure ou égale à 21824 pixels."
+                "La surface totale cumulée des effets est inférieure ou égale à 21 824 pixels."
               ]
             },
             "references": {
@@ -4222,7 +4253,7 @@
               {
                 "ul": [
                   "- une fenêtre modale permettant d’annuler l’action après son achèvement ;\r",
-                  "- pour une fonction de glisser/déposer, le fait d’abandonner l’action si l’utilisateur relâche l’élément en dehors de la zone cible."
+                  "- pour une fonction de glisser-déposer, le fait d’abandonner l’action si l’utilisateur relâche l’élément en dehors de la zone cible."
                 ]
               }
             ],
@@ -4277,7 +4308,7 @@
         {
           "criterium": {
             "number": 9,
-            "title": "Dans chaque page web, les fonctionnalités activables par la réalisation d’actions simultanées sont-elles activables sans actions simultanées (hors cas particuliers) ?",
+            "title": "Dans chaque page web, les fonctionnalités activables par la réalisation d’actions simultanées sont-elles activables sans actions simultanées (hors cas particuliers) ?",
             "tests": {
               "1": [
                 "Dans chaque page web, les fonctionnalités activables par la réalisation d’actions simultanées sont-elles activables sans actions simultanées (hors cas particuliers) ?"
@@ -4287,9 +4318,9 @@
               "Le critère ne s’applique pas aux actions requises par le système, le navigateur ou les technologies d’assistance."
             ],
             "technicalNote": [
-              "Ce critère évalue les actions simultanées, quelles qu’elles soient : commande vocale, clic souris, frappe de touches, toucher d’écran etc. \r",
+              "Ce critère évalue les actions simultanées, quelles qu’elles soient : commande vocale, clic souris, frappe de touches, toucher d’écran, etc. \r",
               "\r",
-              "Le <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#13.5\">critère 13.5</a> quant à lui s’intéresse aux gestes complexes, et donc uniquement aux évènements associés à des pointeurs. Cependant, un [geste complexe](#gestes-complexes-et-gestes-simples) peut également entrer dans le champ d’application des actions simultanées. Par exemple : le geste de pincement à deux doigts sur une animation qui intègre sa propre fonctionnalité de zoom.\r",
+              "Le <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#13.5\">critère 13.5</a> quant à lui s’intéresse aux gestes complexes, et donc uniquement aux événements associés à des pointeurs. Cependant, un [geste complexe](#gestes-complexes-et-gestes-simples) peut également entrer dans le champ d’application des actions simultanées. Par exemple : le geste de pincement à deux doigts sur une animation qui intègre sa propre fonctionnalité de zoom.\r",
               "\r",
               "Dans le cas d’une non-conformité identifiée au <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#13.5\">critère 13.5</a>, nous suggérons de ne pas dupliquer l’erreur sur ce critère."
             ],
@@ -4311,7 +4342,7 @@
               ]
             },
             "particularCases": [
-              "Le critère ne s’applique par lorsqu’une orientation spécifique de l’affichage est [essentielle](#essentiel), par exemple une interface de jeu, une application de piano, une application de dépôt de chèques bancaires, etc.\r",
+              "Le critère ne s’applique pas lorsqu’une orientation spécifique de l’affichage est [essentielle](#essentiel), par exemple une interface de jeu, une application de piano, une application de dépôt de chèques bancaires, etc.\r",
               "\r",
               "Si l’interface est le seul moyen d’accéder au service proposé, une alternative devrait être mise en place pour pallier cette carence."
             ],
@@ -4333,6 +4364,38 @@
         {
           "criterium": {
             "number": 11,
+            "title": "Chaque [CAPTCHA](#captcha) est-il immédiatement précédé d’un texte permettant d’identifier sa nature et sa fonction (hors cas particuliers) ?",
+            "tests": {
+              "1": [
+                "Chaque CAPTCHA est-il immédiatement précédé d’un texte permettant d’identifier sa nature et sa fonction (hors cas particuliers) ?"
+              ]
+            },
+            "particularCases": [
+              "Le critère ne s’applique pas :\r",
+              "\r",
+              {
+                "ul": [
+                  "- aux images CAPTCHA déjà évaluées au <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#1.4\">critère 1.4</a> ;\r",
+                  "- aux champs de formulaires qui constituent à eux-seul un CAPTCHA (type case à cocher unique), dont le nom accessible et l’intitulé visible sont évalués dans la thématique « Formulaires »."
+                ]
+              }
+            ],
+            "technicalNote": [
+              "Un CAPTCHA peut être composite (plusieurs composants interactifs, comme des boutons ou des boutons radios). Dans ce cas, les critères relatifs aux groupements de champs dans la thématique « Formulaires » s’appliquent également."
+            ],
+            "references": {
+              "EN301549-V4": "9.1.1.1",
+              "WCAG": "1.1.1",
+              "RAWEB1.1": "N/A",
+              "Techniques": [
+                "G143"
+              ]
+            }
+          }
+        },
+        {
+          "criterium": {
+            "number": 12,
             "title": "Pour chaque [CAPTCHA](#captcha), une solution d’accès alternatif au contenu ou à la fonction du CAPTCHA est-elle présente ?",
             "tests": {
               "1": [
@@ -4349,7 +4412,7 @@
             "technicalNote": [
               "Un CAPTCHA qui repose à la fois sur une information visuelle et sonore, devra être évalué par les deux tests.\r",
               "\r",
-              "Il existe une particularité pour les procédures d’authentification, avec des attentes sur la portée des [tests cognitifs](#test-cognitif). L’alternative qui serait proposée en recommandation de correction de ce critère devra aussi satisfaire le {% crit 13.13  %}."
+              "Il existe une particularité pour les procédures d’authentification, avec des attentes sur la portée des [tests cognitifs](#test-cognitif). L’alternative qui serait proposée en recommandation de correction de ce critère devra aussi satisfaire le <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#13.14\">critère 13.14</a>."
             ],
             "references": {
               "EN301549-V4": "9.1.1.1",
@@ -4362,7 +4425,7 @@
         },
         {
           "criterium": {
-            "number": 12,
+            "number": 13,
             "title": "Chaque fonctionnalité d’identification ou de contrôle qui repose sur l’utilisation d’une [caractéristique biologique](#caracteristique-biologique) de l’utilisateur dispose-t-elle d’une méthode alternative qui ne repose pas sur une caractéristique biologique ?",
             "tests": {
               "1": [
@@ -4377,7 +4440,7 @@
         },
         {
           "criterium": {
-            "number": 13,
+            "number": 14,
             "title": "Pour chaque étape d’un processus d’authentification, aucun [test cognitif](#test-cognitif) n’est requis, à moins que le test réponde à l’une des exigences suivantes. Cette règle est-elle respectée ?",
             "tests": {
               "1": [
@@ -4406,7 +4469,7 @@
         },
         {
           "criterium": {
-            "number": 14,
+            "number": 15,
             "title": "Dans chaque page web, chaque [contenu cryptique](#contenu-cryptique) est-il correctement identifié (hors cas particuliers) ?",
             "tests": {
               "1": [
@@ -4419,7 +4482,7 @@
               ]
             },
             "particularCases": [
-              "Le critère ne s’applique aux contenus cryptiques porteurs d’information déjà identifié comme image à l’aide d’un attribut WAI-ARIA `role=\"img\"`. Ces contenus sont évalués aux critères 1.1 et 1.3."
+              "Le critère ne s’applique pas aux contenus cryptiques porteurs d’information déjà identifié comme image à l’aide d’un attribut WAI-ARIA `role=\"img\"`. Ces contenus sont évalués aux critères 1.2 et 1.3."
             ],
             "technicalNote": [
               "Si un contenu cryptique (décoratif ou porteur d’information) est imbriqué dans un élément possédant un attribut WAI-ARIA `aria-hidden=\"true\"`, quel que soit le niveau d’imbrication, alors il sera considéré comme étant masqué pour les technologies d’assistance.\r",
@@ -4440,7 +4503,7 @@
         },
         {
           "criterium": {
-            "number": 15,
+            "number": 16,
             "title": "Dans chaque page web, pour chaque [contenu cryptique](#contenu-cryptique) ayant une alternative, cette alternative est-elle pertinente (hors cas particuliers) ?",
             "tests": {
               "1": [
@@ -4450,7 +4513,7 @@
               ]
             },
             "particularCases": [
-              "Le critère ne s’applique aux contenus cryptiques porteurs d’information déjà identifié comme image à l’aide d’un attribut WAI-ARIA `role=\"img\"`. Ces contenus sont évalués aux critères 1.1 et 1.3."
+              "Le critère ne s’applique pas aux contenus cryptiques porteurs d’information déjà identifié comme image à l’aide d’un attribut WAI-ARIA `role=\"img\"`. Ces contenus sont évalués aux critères 1.1 et 1.3."
             ],
             "references": {
               "EN301549-V4": "9.1.1.1",
@@ -4466,7 +4529,7 @@
         },
         {
           "criterium": {
-            "number": 16,
+            "number": 17,
             "title": "Dans chaque page web, chaque document bureautique est-il compatible avec l’accessibilité (hors cas particuliers) ?",
             "tests": {
               "1": [
@@ -4491,7 +4554,7 @@
         },
         {
           "criterium": {
-            "number": 17,
+            "number": 18,
             "title": "Pour chaque [conversion](#conversion) d’un [document](#document), les [informations relatives à l’accessibilité](#information-d-accessibilite) disponibles dans le document source sont-elles conservées dans le document de destination (hors cas particuliers) ?",
             "tests": {
               "1": [
@@ -4510,8 +4573,8 @@
         },
         {
           "criterium": {
-            "number": 18,
-            "title": "Pour chaque [clavier ou pavé](#clavier-ou-pave) qui intègre une [fonctionnalité de répétition de touches alphanumériques](#fonctionnalite-de-repetition-de-touches), les délais sont-ils suffisants (hors cas particuliers) ?",
+            "number": 19,
+            "title": "Pour chaque [clavier ou pavé](#clavier-ou-pave) qui intègre une [fonctionnalité de répétition de touches alphanumériques](#fonctionnalite-de-repetition-de-touches), les délais sont-ils suffisants (hors cas particuliers) ?",
             "tests": {
               "1": [
                 "Pour chaque clavier ou pavé qui intègre une fonctionnalité de répétition des touches alphanumériques, les conditions suivantes sont-elles respectées ?",
@@ -4537,7 +4600,7 @@
         },
         {
           "criterium": {
-            "number": 19,
+            "number": 20,
             "title": "Pour chaque [clavier ou pavé](#clavier-ou-pave) qui permet de régler le [délai de la double frappe](#delai-de-la-double-frappe), le délai peut-il être paramétré jusqu’à au moins à 0,5 seconde ?",
             "tests": {
               "1": [
@@ -4552,7 +4615,7 @@
         },
         {
           "criterium": {
-            "number": 20,
+            "number": 21,
             "title": "Pour chaque [fonctionnalité d’accessibilité](#fonctionnalite-d-accessibilite) décrite dans la [documentation](#documentation), le [mécanisme qui permet de l’activer](#mecanisme-qui-permet-d-activer-une-fonctionnalite-d-accessibilite) répond aux besoins d’accessibilité des utilisateurs concernés. Cette règle est-elle respectée (hors cas particuliers) ?",
             "tests": {
               "1": [
@@ -4563,7 +4626,7 @@
               "Le critère ne s’applique pas aux fonctionnalités intégrées au système d’exploitation ou au navigateur."
             ],
             "technicalNote": [
-              "Le <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#3.3\">critère 3.3</a> et le <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#3.4\">critère 3.4</a> évaluent le contraste de couleur d’un composant qui permet de permuter vers une version suffisamment contrastée d’une page. Si le composant est évalué conforme au <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#3.3\">critère 3.3</a> ou au <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#3.4\">critère 3.4</a>, et qu’il est le seul documenté dans le site, alors le critère 13.20 est aussi conforme."
+              "Le <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#3.3\">critère 3.3</a> et le <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#3.4\">critère 3.4</a> évaluent le contraste de couleur d’un composant qui permet de permuter vers une version suffisamment contrastée d’une page. Si le composant est évalué conforme au <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#3.3\">critère 3.3</a> ou au <a href=\"https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#3.4\">critère 3.4</a>, et qu’il est le seul documenté dans le site, alors le critère 13.21 est aussi conforme."
             ],
             "references": {
               "EN301549-V4": 5.2,
@@ -4574,7 +4637,7 @@
       ]
     },
     {
-      "topic": "Informations sur les produits et services",
+      "topic": "Information sur les produits et services",
       "number": 14,
       "criteria": [
         {
@@ -4603,13 +4666,13 @@
             "title": "Les informations sur les [produits](#produits-et-services) sont-elles conformes aux [règles d’accessibilité numérique](#regles-d-accessibilite-numerique) ?",
             "tests": {
               "1": [
-                "Les informations sur les produits mises à disposition au format web (HTML, CSS) est-elle conforme au [RAWeb](../raweb2/criteres.html) ?"
+                "Les informations sur les produits mises à disposition au format web (HTML, CSS) sont-elles conformes au [RAWeb](../raweb2/criteres.html) ?"
               ],
               "2": [
-                "Les informations sur les produits mises à disposition au format PDF est-elle conforme au [RAPDF](../rapdf1.1/index.html) ?"
+                "Les informations sur les produits mises à disposition au format PDF sont-elles conformes au [RAPDF](../rapdf1.1/index.html) ?"
               ],
               "3": [
-                "Les informations sur les produits mises à disposition dans un format non web (hors PDF) est-elle conforme aux critères de la [section 10 <span lang=\"en\">Non-web documents</span>](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf#page=71) de la norme européenne EN 301 549 V4.1.1 ?"
+                "Les informations sur les produits mises à disposition dans un format non web (hors PDF) sont-elles conformes aux critères de la [section 10 <span lang=\"en\">Non-web documents</span>](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf#page=71) de la norme européenne EN 301 549 V4.1.1 ?"
               ]
             },
             "references": {
@@ -4625,13 +4688,13 @@
             "title": "Les informations sur les [services](#produits-et-services) sont-elles conformes aux [règles d’accessibilité numérique](#regles-d-accessibilite-numerique) ?",
             "tests": {
               "1": [
-                "Les informations sur les services mises à disposition au format web (HTML, CSS) est-elle conforme au [RAWeb](../raweb2/criteres.html) ?"
+                "Les informations sur les services mises à disposition au format web (HTML, CSS) sont-elles conformes au [RAWeb](../raweb2/criteres.html) ?"
               ],
               "2": [
-                "Les informations sur les services mises à disposition au format PDF est-elle conforme au [RAPDF](../rapdf1.1/index.html) ?"
+                "Les informations sur les services mises à disposition au format PDF sont-elles conformes au [RAPDF](../rapdf1.1/index.html) ?"
               ],
               "3": [
-                "Les informations sur les services mises à disposition dans un format non web (hors PDF) est-elle conforme aux critères de la [section 10 <span lang=\"en\">Non-web documents</span>](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf#page=71) de la norme européenne EN 301 549 V4.1.1 ?"
+                "Les informations sur les services mises à disposition dans un format non web (hors PDF) sont-elles conformes aux critères de la [section 10 <span lang=\"en\">Non-web documents</span>](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf#page=71) de la norme européenne EN 301 549 V4.1.1 ?"
               ]
             },
             "references": {
@@ -4757,7 +4820,7 @@
             "title": "Chaque [service d’assistance](#service-d-assistance) fournit-il des informations relatives aux [fonctionnalités d’accessibilité](#fonctionnalite-d-accessibilite) et à la compatibilité avec l’accessibilité, décrites dans la [documentation](#documentation) du site web ?",
             "tests": {
               "1": [
-                "Chaque service d’assistance fournit-il des informations relatives aux fonctionnalités d’accessibilité et à la compatibilité avec l’accessibilité, décrites dans la documentationdu site web ?"
+                "Chaque service d’assistance fournit-il des informations relatives aux fonctionnalités d’accessibilité et à la compatibilité avec l’accessibilité, décrites dans la documentation du site web ?"
               ]
             },
             "references": {
@@ -4790,7 +4853,7 @@
         {
           "criterium": {
             "number": 1,
-            "title": "Pour chaque application web de [communication orale en temps réel](#application-web-de-communication-orale-bidirectionnelle) qui peut interagir avec d’autres applications de communication orale en temps réel, la documentation technique référence-t-elle les spécifications pour l’interopérabilité audio ?",
+            "title": "Pour chaque application web de [communication orale en temps réel](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) qui peut interagir avec d’autres applications de communication orale en temps réel, la documentation technique référence-t-elle les spécifications pour l’interopérabilité audio ?",
             "tests": {
               "1": [
                 "Pour chaque application web de communication orale en temps réel qui peut interagir avec d’autres applications de communication orale en temps réel, la documentation vérifie-t-elle ces conditions ?",
@@ -4807,10 +4870,10 @@
         {
           "criterium": {
             "number": 2,
-            "title": "Pour chaque [application web de communication orale en temps réel](#application-web-de-communication-orale-bidirectionnelle), l’application est-elle capable de capter, transmettre et restituer la communication orale sur une gamme de fréquences dont la limite inférieure est de 250 Hz au plus et la limite supérieure est de 7 000 Hz au moins ?",
+            "title": "Pour chaque [application web de communication orale en temps réel](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel), l’application est-elle capable de capter, transmettre et restituer la communication orale sur une gamme de fréquences dont la limite inférieure est de 250 Hz au plus et la limite supérieure est de 7 000 Hz au moins ?",
             "tests": {
               "1": [
-                "Pour chaque application web de communication orale en temps réel, l’application est-elle capable de capter, transmettre et restituer la communication orale sur une gamme de fréquences dont la limite inférieure est de 250 Hz au plus et la limite supérieure est de 7 000 Hz au moins ?"
+                "Pour chaque application web de communication orale en temps réel, l’application est-elle capable de capter, transmettre et restituer la communication orale sur une gamme de fréquences dont la limite inférieure est de 250 Hz au plus et la limite supérieure est de 7 000 Hz au moins ?"
               ]
             },
             "references": {
@@ -4822,7 +4885,7 @@
         {
           "criterium": {
             "number": 3,
-            "title": "Chaque application web qui permet une [communication orale en temps réel](#application-web-de-communication-orale-bidirectionnelle) dispose-t-elle d’une fonctionnalité de [communication écrite en temps réel](#communication-ecrite-en-temps-reel) ?",
+            "title": "Chaque application web qui permet une [communication orale en temps réel](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) dispose-t-elle d’une fonctionnalité de [communication écrite en temps réel](#communication-ecrite-en-temps-reel) ?",
             "tests": {
               "1": [
                 "Chaque application web qui permet une communication orale en temps réel vérifie-t-elle une de ces conditions ?",
@@ -4839,7 +4902,7 @@
         {
           "criterium": {
             "number": 4,
-            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle) et [écrite en temps réel](#communication-ecrite-en-temps-reel), les deux modes sont-ils utilisables simultanément ?",
+            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et [écrite en temps réel](#communication-ecrite-en-temps-reel), les deux modes sont-ils utilisables simultanément ?",
             "tests": {
               "1": [
                 "Pour chaque application web qui permet une communication orale et écrite en temps réel, les deux modes sont-ils utilisables simultanément ?"
@@ -4854,7 +4917,7 @@
         {
           "criterium": {
             "number": 5,
-            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle) et [écrite en temps réel](#communication-ecrite-en-temps-reel), chaque action de communication agit simultanément sur l’ensemble des médias disponibles en [une seule action](#action-unique), si nécessaire. Cette règle est-elle respectée ?",
+            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et [écrite en temps réel](#communication-ecrite-en-temps-reel), chaque action de communication agit simultanément sur l’ensemble des médias disponibles en [une seule action](#action-unique), si nécessaire. Cette règle est-elle respectée ?",
             "tests": {
               "1": [
                 "Chaque application web qui permet une communication orale et écrite en temps réel vérifie-t-elle ces conditions ?",
@@ -4874,7 +4937,7 @@
         {
           "criterium": {
             "number": 6,
-            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle) et [écrite en temps réel](#communication-ecrite-en-temps-reel), les messages peuvent-ils être identifiés ?",
+            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et [écrite en temps réel](#communication-ecrite-en-temps-reel), les messages peuvent-ils être identifiés ?",
             "tests": {
               "1": [
                 "Pour chaque application web qui permet une communication orale et écrite en temps réel, les messages vérifient-ils ces conditions ?",
@@ -4892,10 +4955,10 @@
         {
           "criterium": {
             "number": 7,
-            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle) et [écrite en temps réel](#communication-ecrite-en-temps-reel) qui permet d’identifier l’activité des interlocuteurs oralisants, il est possible d’identifier l’activité de tous les interlocuteurs utilisant le texte en temps réel de manière active. Cette règle est-elle respectée ?",
+            "title": "Pour chaque application web offrant une [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et [écrite en temps réel](#communication-ecrite-en-temps-reel) qui permet d’identifier l’activité des interlocuteurs oralisants, il est possible d’identifier l’activité de tous les interlocuteurs utilisant le texte en temps réel de manière active. Cette règle est-elle respectée ?",
             "tests": {
               "1": [
-                "Pour chaque application web qui permet une communication orale et écrite en temps réel qui permet d’identifier l’activité des interlocuteurs oralisants, il est possible d’identifier l’activité de tous les interlocuteurs utilisant le texte en temps réel de manière active. Cette règle est-elle respectée ?"
+                "Pour chaque application web offrant une communication orale et écrite en temps réel qui permet d’identifier l’activité des interlocuteurs oralisants, il est possible d’identifier l’activité de tous les interlocuteurs utilisant le texte en temps réel de manière active. Cette règle est-elle respectée ?"
               ]
             },
             "references": {
@@ -4907,7 +4970,7 @@
         {
           "criterium": {
             "number": 8,
-            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle) et [écrite en temps réel](#communication-ecrite-en-temps-reel), un indicateur visuel de l’activité orale des autres participants est-il présent ?",
+            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et [écrite en temps réel](#communication-ecrite-en-temps-reel), un indicateur visuel de l’activité orale des autres participants est-il présent ?",
             "tests": {
               "1": [
                 "Pour chaque application web qui permet une communication orale et écrite en temps réel, un indicateur visuel de l’activité orale des autres participants est-il présent ?"
@@ -4922,15 +4985,15 @@
         {
           "criterium": {
             "number": 9,
-            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle) et [écrite en temps réel](#communication-ecrite-en-temps-reel), les messages sont-ils présentés par ordre chronologique  en blocs de texte ?",
+            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et [écrite en temps réel](#communication-ecrite-en-temps-reel), les messages sont-ils présentés par ordre chronologique en blocs de texte ?",
             "tests": {
               "1": [
                 "Pour chaque application web qui permet une communication orale et écrite en temps réel, les messages de chaque source sont-ils regroupés en blocs de texte présentés par ordre chronologique de création ou de modification ?"
               ],
               "2": [
                 "Pour chaque application web qui permet une communication orale et écrite en temps réel, la création des blocs de messages vérifie-t-elle ces conditions ?",
-                "Un nouveau bloc est créé après un signe de ponctuation suivi d’un espace ;",
-                "Un nouveau bloc est créé après un saut de ligne ;",
+                "Un nouveau bloc est créé après un signe de ponctuation suivi d’un espace.",
+                "Un nouveau bloc est créé après un saut de ligne.",
                 "Un nouveau bloc est créé après 5 secondes sans nouveau caractère saisi ou reçu."
               ]
             },
@@ -4943,7 +5006,7 @@
         {
           "criterium": {
             "number": 10,
-            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle) et [écrite en temps réel](#communication-ecrite-en-temps-reel), l’intégralité du texte en temps réel échangé pendant une communication est-elle consultable ?",
+            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et [écrite en temps réel](#communication-ecrite-en-temps-reel), l’intégralité du texte en temps réel échangé pendant une communication est-elle consultable ?",
             "tests": {
               "1": [
                 "Pour chaque application web qui permet une communication orale et écrite en temps réel, l’intégralité du texte en temps réel échangé pendant une communication vérifie-t-elle ces conditions ?",
@@ -4960,7 +5023,7 @@
         {
           "criterium": {
             "number": 11,
-            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle) et [écrite en temps réel](#communication-ecrite-en-temps-reel), et qui permet la génération de [fréquences vocales](#frequences-vocales), la méthode de génération de ces fréquences est-elle distincte de la méthode de saisie du texte en temps réel ?",
+            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et [écrite en temps réel](#communication-ecrite-en-temps-reel), et qui permet la génération de [fréquences vocales](#frequences-vocales), la méthode de génération de ces fréquences est-elle distincte de la méthode de saisie du texte en temps réel ?",
             "tests": {
               "1": [
                 "Chaque application web qui permet une communication orale et écrite en temps réel, et qui permet la génération de fréquences vocales, respecte-t-elle ces conditions ?",
@@ -4978,10 +5041,10 @@
         {
           "criterium": {
             "number": 12,
-            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle) et [écrite en temps réel](#communication-ecrite-en-temps-reel), le délai de transmission de chaque [unité de saisie](#unite-de-saisie) est de 500ms ou moins. Cette règle est-elle respectée ?",
+            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et [écrite en temps réel](#communication-ecrite-en-temps-reel), le délai de transmission de chaque [unité de saisie](#unite-de-saisie) est de 500 ms ou moins. Cette règle est-elle respectée ?",
             "tests": {
               "1": [
-                "Pour chaque application web qui permet une communication orale et écrite en temps réel, le délai de transmission de chaque unité de saisie est de 500ms ou moins. Cette règle est-elle respectée ?"
+                "Pour chaque application web qui permet une communication orale et écrite en temps réel, le délai de transmission de chaque unité de saisie est de 500 ms ou moins. Cette règle est-elle respectée ?"
               ]
             },
             "references": {
@@ -4993,7 +5056,7 @@
         {
           "criterium": {
             "number": 13,
-            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle) et [écrite en temps réel](#communication-ecrite-en-temps-reel), l’interface de saisie du texte en temps réel permet-elle la modification du texte en cours d’édition ?",
+            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et [écrite en temps réel](#communication-ecrite-en-temps-reel), l’interface de saisie du texte en temps réel permet-elle la modification du texte en cours d’édition ?",
             "tests": {
               "1": [
                 "Pour chaque application web qui permet une communication orale et écrite en temps réel, l’interface de saisie de texte en temps réel vérifie-t-elle ces conditions ?",
@@ -5011,7 +5074,7 @@
         {
           "criterium": {
             "number": 14,
-            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle) et [écrite en temps réel](#communication-ecrite-en-temps-reel), la fonctionnalité de texte en temps réel est capable de recevoir et d’afficher simultanément au moins 90 caractères par seconde d’au moins 3 sources. Cette règle est-elle respectée ?",
+            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et [écrite en temps réel](#communication-ecrite-en-temps-reel), la fonctionnalité de texte en temps réel est capable de recevoir et d’afficher simultanément au moins 90 caractères par seconde d’au moins 3 sources. Cette règle est-elle respectée ?",
             "tests": {
               "1": [
                 "Pour chaque application web qui permet une communication orale et écrite en temps réel, la fonctionnalité de texte en temps réel est capable de recevoir et d’afficher simultanément au moins 90 caractères par seconde d’au moins 3 sources. Cette règle est-elle respectée ?"
@@ -5026,7 +5089,7 @@
         {
           "criterium": {
             "number": 15,
-            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle) et [écrite en temps réel](#communication-ecrite-en-temps-reel),  la fonctionnalité de texte en temps réel prend-elle en charge l’ensemble des caractères nécessaires dans son contexte d’utilisation ?",
+            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et [écrite en temps réel](#communication-ecrite-en-temps-reel), la fonctionnalité de texte en temps réel prend-elle en charge l’ensemble des caractères nécessaires dans son contexte d’utilisation ?",
             "tests": {
               "1": [
                 "Pour chaque application web qui permet une communication orale et écrite en temps réel, la fonctionnalité de texte en temps réel vérifie-t-elle ces conditions ?",
@@ -5045,7 +5108,7 @@
         {
           "criterium": {
             "number": 16,
-            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle) et [écrite en temps réel](#communication-ecrite-en-temps-reel), la fonctionnalité de saisie du texte en temps réel autorise-t-elle toutes les méthodes de saisie de texte disponibles sur le terminal ?",
+            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et [écrite en temps réel](#communication-ecrite-en-temps-reel), la fonctionnalité de saisie du texte en temps réel autorise-t-elle toutes les méthodes de saisie de texte disponibles sur le terminal ?",
             "tests": {
               "1": [
                 "Pour chaque application web qui permet une communication orale et écrite en temps réel, la fonctionnalité de saisie du texte en temps réel autorise-t-elle toutes les méthodes de saisie de texte disponibles sur le terminal ?"
@@ -5060,7 +5123,7 @@
         {
           "criterium": {
             "number": 17,
-            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle) et [écrite en temps réel](#communication-ecrite-en-temps-reel), la fonctionnalité de texte en temps réel est-elle disponible quels que soient les paramètres du système ou de l’application ?",
+            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et [écrite en temps réel](#communication-ecrite-en-temps-reel), la fonctionnalité de texte en temps réel est-elle disponible quels que soient les paramètres du système ou de l’application ?",
             "tests": {
               "1": [
                 "Chaque application web qui permet une communication orale et écrite en temps réel vérifie-t-elle ces conditions ?",
@@ -5078,7 +5141,7 @@
         {
           "criterium": {
             "number": 18,
-            "title": "La documentation de chaque application web de [communication en temps réel](#application-web-de-communication-orale-bidirectionnelle) qui dispose d’une fonctionnalité de [communication écrite en temps réel](#communication-ecrite-en-temps-reel) référence-t-elle les spécifications pour permettre l’interopérabilité du texte en temps réel avec d’autres applications ?",
+            "title": "La documentation de chaque application web de [communication en temps réel](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) qui dispose d’une fonctionnalité de [communication écrite en temps réel](#communication-ecrite-en-temps-reel) référence-t-elle les spécifications pour permettre l’interopérabilité du texte en temps réel avec d’autres applications ?",
             "tests": {
               "1": [
                 "La documentation de chaque application web de communication en temps réel qui dispose d’une fonctionnalité de communication écrite en temps réel référence-t-elle les spécifications utilisées pour permettre l’interopérabilité du texte en temps réel avec d’autres applications ?"
@@ -5125,7 +5188,7 @@
         {
           "criterium": {
             "number": 21,
-            "title": "Pour chaque application web de [communication orale en temps réel](#application-web-de-communication-orale-bidirectionnelle) qui dispose d’une vidéo en temps réel, la résolution de la vidéo répond à la [norme QVGA](#qvga) au moins. Cette règle est-elle respectée ?",
+            "title": "Pour chaque application web de [communication orale en temps réel](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) qui dispose d’une vidéo en temps réel, la résolution de la vidéo répond à la [norme QVGA](#qvga) au moins. Cette règle est-elle respectée ?",
             "tests": {
               "1": [
                 "Pour chaque application web de communication orale en temps réel qui dispose d’une vidéo en temps réel, la résolution de la vidéo répond à la norme QVGA au moins. Cette règle est-elle respectée ?"
@@ -5133,14 +5196,15 @@
             },
             "references": {
               "EN301549-V4": "6.5.2",
-              "RAWEB1.1": "17.11.1[C1]"
+              "RAWEB1.1": "17.11.1",
+              "C-RAWEB1.1": "17.11.1[C1]"
             }
           }
         },
         {
           "criterium": {
             "number": 22,
-            "title": "Pour chaque application web de [communication orale en temps réel](#application-web-de-communication-orale-bidirectionnelle) qui dispose d’une vidéo en temps réel, la fréquence des images est de 20 images par seconde au moins. Cette règle est-elle respectée ?",
+            "title": "Pour chaque application web de [communication orale en temps réel](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) qui dispose d’une vidéo en temps réel, la fréquence des images est de 20 images par seconde au moins. Cette règle est-elle respectée ?",
             "tests": {
               "1": [
                 "Pour chaque application web de communication orale en temps réel qui dispose d’une vidéo en temps réel, la fréquence des images est de 20 images par seconde au moins. Cette règle est-elle respectée ?"
@@ -5148,29 +5212,31 @@
             },
             "references": {
               "EN301549-V4": "6.5.3",
-              "RAWEB1.1": "17.11.1[C2]"
+              "RAWEB1.1": "17.11.1",
+              "C-RAWEB1.1": "17.11.1[C2]"
             }
           }
         },
         {
           "criterium": {
             "number": 23,
-            "title": "Pour chaque application web de [communication orale en temps réel](#application-web-de-communication-orale-bidirectionnelle) qui dispose d’une vidéo en temps réel, le décalage entre la vidéo et les paroles ne doit pas être supérieur à 100 ms. Cette règle est-elle respectée ?",
+            "title": "Pour chaque application web de [communication orale en temps réel](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) qui dispose d’une vidéo en temps réel, le décalage entre la vidéo et les paroles ne doit pas être supérieur à 100 ms. Cette règle est-elle respectée ?",
             "tests": {
               "1": [
-                "Pour chaque application web de communication orale en temps réel qui dispose d’une vidéo en temps réel, le décalage entre la vidéo et les paroles ne doit pas être supérieur à 100 ms. Cette règle est-elle respectée ?"
+                "Pour chaque application web de communication orale en temps réel qui dispose d’une vidéo en temps réel, le décalage entre la vidéo et les paroles ne doit pas être supérieur à 100 ms. Cette règle est-elle respectée ?"
               ]
             },
             "references": {
               "EN301549-V4": "6.5.4",
-              "RAWEB1.1": "17.11.1[C3]"
+              "RAWEB1.1": "17.11.1",
+              "C-RAWEB1.1": "17.11.1[C3]"
             }
           }
         },
         {
           "criterium": {
             "number": 24,
-            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle) et [écrite en temps réel](#communication-ecrite-en-temps-reel) qui dispose d’une vidéo en temps réel, un indicateur visuel de l’activité orale est-il présent ?",
+            "title": "Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et [écrite en temps réel](#communication-ecrite-en-temps-reel) qui dispose d’une vidéo en temps réel, un indicateur visuel de l’activité orale est-il présent ?",
             "tests": {
               "1": [
                 "Pour chaque application web qui permet une communication orale et écrite en temps réel qui dispose d’une vidéo en temps réel, un indicateur visuel de l’activité orale est-il présent ?"
@@ -5185,7 +5251,7 @@
         {
           "criterium": {
             "number": 25,
-            "title": "Pour chaque application web de [communication orale](#application-web-de-communication-orale-bidirectionnelle) et vidéo en temps réel qui permet d’identifier l’activité des interlocuteurs oralisants, il est possible d’identifier l’activité de tous les interlocuteurs signants. Cette règle est-elle respectée ?",
+            "title": "Pour chaque application web de [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et vidéo en temps réel qui permet d’identifier l’activité des interlocuteurs oralisants, il est possible d’identifier l’activité de tous les interlocuteurs signants. Cette règle est-elle respectée ?",
             "tests": {
               "1": [
                 "Pour chaque application web de communication orale et vidéo en temps réel qui permet d’identifier l’activité des interlocuteurs oralisants, il est possible d’identifier l’activité de tous les interlocuteurs signants. Cette règle est-elle respectée ?"
@@ -5200,7 +5266,7 @@
         {
           "criterium": {
             "number": 26,
-            "title": "Pour chaque application web de [communication orale](#application-web-de-communication-orale-bidirectionnelle) et vidéo en temps réel qui peut interagir avec d’autres applications de communication orale et vidéo en temps réel, la documentation technique référence-t-elle les spécifications pour l’interopérabilité vidéo ?",
+            "title": "Pour chaque application web de [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et vidéo en temps réel qui peut interagir avec d’autres applications de communication orale et vidéo en temps réel, la documentation technique référence-t-elle les spécifications pour l’interopérabilité vidéo ?",
             "tests": {
               "1": [
                 "Pour chaque application web de communication orale et vidéo en temps réel qui peut interagir avec d’autres applications de communication orale et vidéo en temps réel, la documentation technique respecte-t-elle une de ces conditions ?",

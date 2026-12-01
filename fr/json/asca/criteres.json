@@ -428,7 +428,7 @@
     {
       "id": 48,
       "critere": "6.2",
-      "recommandation": "Chaque lien ayant un nom accessible, ce nom accessible est-il pertinent (hors cas particuliers) ?",
+      "recommandation": "Pour chaque lien ayant un nom accessible, ce nom accessible est-il pertinent (hors cas particuliers) ?",
       "level": "A",
       "theme": "Liens",
       "defaultStatus": "NT",
@@ -662,7 +662,7 @@
     {
       "id": 74,
       "critere": "10.1",
-      "recommandation": "Dans le site web, des feuilles de styles sont-elles utilisées pour contrôler la présentation de l’information ?",
+      "recommandation": "Dans le site web, des feuilles de style sont-elles utilisées pour contrôler la présentation de l’information ?",
       "level": "A",
       "theme": "Présentation de l’information",
       "defaultStatus": "NT",
@@ -1148,7 +1148,7 @@
     {
       "id": 128,
       "critere": "13.11",
-      "recommandation": "Pour chaque CAPTCHA, une solution d’accès alternatif au contenu ou à la fonction du CAPTCHA est-elle présente ?",
+      "recommandation": "Chaque CAPTCHA est-il immédiatement précédé d’un texte permettant d’identifier sa nature et sa fonction (hors cas particuliers) ?",
       "level": "A",
       "theme": "Consultation",
       "defaultStatus": "NT",
@@ -1157,7 +1157,7 @@
     {
       "id": 129,
       "critere": "13.12",
-      "recommandation": "Chaque fonctionnalité d’identification ou de contrôle qui repose sur l’utilisation d’une caractéristique biologique de l’utilisateur dispose-t-elle d’une méthode alternative qui ne repose pas sur une caractéristique biologique ?",
+      "recommandation": "Pour chaque CAPTCHA, une solution d’accès alternatif au contenu ou à la fonction du CAPTCHA est-elle présente ?",
       "level": "A",
       "theme": "Consultation",
       "defaultStatus": "NT",
@@ -1166,8 +1166,8 @@
     {
       "id": 130,
       "critere": "13.13",
-      "recommandation": "Pour chaque étape d’un processus d’authentification, aucun test cognitif n’est requis, à moins que le test réponde à l’une des exigences suivantes. Cette règle est-elle respectée ?",
-      "level": "AA",
+      "recommandation": "Chaque fonctionnalité d’identification ou de contrôle qui repose sur l’utilisation d’une caractéristique biologique de l’utilisateur dispose-t-elle d’une méthode alternative qui ne repose pas sur une caractéristique biologique ?",
+      "level": "A",
       "theme": "Consultation",
       "defaultStatus": "NT",
       "defaultDerogation": "N"
@@ -1175,8 +1175,8 @@
     {
       "id": 131,
       "critere": "13.14",
-      "recommandation": "Dans chaque page web, chaque contenu cryptique est-il correctement identifié (hors cas particuliers) ?",
-      "level": "A",
+      "recommandation": "Pour chaque étape d’un processus d’authentification, aucun test cognitif n’est requis, à moins que le test réponde à l’une des exigences suivantes. Cette règle est-elle respectée ?",
+      "level": "AA",
       "theme": "Consultation",
       "defaultStatus": "NT",
       "defaultDerogation": "N"
@@ -1184,7 +1184,7 @@
     {
       "id": 132,
       "critere": "13.15",
-      "recommandation": "Dans chaque page web, pour chaque contenu cryptique ayant une alternative, cette alternative est-elle pertinente (hors cas particuliers) ?",
+      "recommandation": "Dans chaque page web, chaque contenu cryptique est-il correctement identifié (hors cas particuliers) ?",
       "level": "A",
       "theme": "Consultation",
       "defaultStatus": "NT",
@@ -1193,7 +1193,7 @@
     {
       "id": 133,
       "critere": "13.16",
-      "recommandation": "Dans chaque page web, chaque document bureautique est-il compatible avec l’accessibilité (hors cas particuliers) ?",
+      "recommandation": "Dans chaque page web, pour chaque contenu cryptique ayant une alternative, cette alternative est-elle pertinente (hors cas particuliers) ?",
       "level": "A",
       "theme": "Consultation",
       "defaultStatus": "NT",
@@ -1202,8 +1202,8 @@
     {
       "id": 134,
       "critere": "13.17",
-      "recommandation": "Pour chaque conversion d’un document, les informations relatives à l’accessibilité disponibles dans le document source sont-elles conservées dans le document de destination (hors cas particuliers) ?",
-      "level": "AA",
+      "recommandation": "Dans chaque page web, chaque document bureautique est-il compatible avec l’accessibilité (hors cas particuliers) ?",
+      "level": "N/A",
       "theme": "Consultation",
       "defaultStatus": "NT",
       "defaultDerogation": "N"
@@ -1211,7 +1211,7 @@
     {
       "id": 135,
       "critere": "13.18",
-      "recommandation": "Pour chaque clavier ou pavé qui intègre une fonctionnalité de répétition de touches alphanumériques, les délais sont-ils suffisants (hors cas particuliers) ?",
+      "recommandation": "Pour chaque conversion d’un document, les informations relatives à l’accessibilité disponibles dans le document source sont-elles conservées dans le document de destination (hors cas particuliers) ?",
       "level": "AA",
       "theme": "Consultation",
       "defaultStatus": "NT",
@@ -1220,7 +1220,7 @@
     {
       "id": 136,
       "critere": "13.19",
-      "recommandation": "Pour chaque clavier ou pavé qui permet de régler le délai de la double frappe, le délai peut-il être paramétré jusqu’à au moins à 0,5 seconde ?",
+      "recommandation": "Pour chaque clavier ou pavé qui intègre une fonctionnalité de répétition de touches alphanumériques, les délais sont-ils suffisants (hors cas particuliers) ?",
       "level": "AA",
       "theme": "Consultation",
       "defaultStatus": "NT",
@@ -1229,6 +1229,15 @@
     {
       "id": 137,
       "critere": "13.20",
+      "recommandation": "Pour chaque clavier ou pavé qui permet de régler le délai de la double frappe, le délai peut-il être paramétré jusqu’à au moins à 0,5 seconde ?",
+      "level": "AA",
+      "theme": "Consultation",
+      "defaultStatus": "NT",
+      "defaultDerogation": "N"
+    },
+    {
+      "id": 138,
+      "critere": "13.21",
       "recommandation": "Pour chaque fonctionnalité d’accessibilité décrite dans la documentation, le mécanisme qui permet de l’activer répond aux besoins d’accessibilité des utilisateurs concernés. Cette règle est-elle respectée (hors cas particuliers) ?",
       "level": "A",
       "theme": "Consultation",
@@ -1236,34 +1245,34 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 138,
+      "id": 139,
       "critere": "14.1",
       "recommandation": "La documentation du site web décrit-elle les fonctionnalités d’accessibilité disponibles et les informations relatives à la compatibilité avec l’accessibilité ?",
       "level": "AA",
-      "theme": "Informations sur les produits et services",
-      "defaultStatus": "NT",
-      "defaultDerogation": "N"
-    },
-    {
-      "id": 139,
-      "critere": "14.2",
-      "recommandation": "Les informations sur les produits sont-elles conformes aux règles d’accessibilité numérique ?",
-      "level": "AA",
-      "theme": "Informations sur les produits et services",
+      "theme": "Information sur les produits et services",
       "defaultStatus": "NT",
       "defaultDerogation": "N"
     },
     {
       "id": 140,
-      "critere": "14.3",
-      "recommandation": "Les informations sur les services sont-elles conformes aux règles d’accessibilité numérique ?",
+      "critere": "14.2",
+      "recommandation": "Les informations sur les produits sont-elles conformes aux règles d’accessibilité numérique ?",
       "level": "AA",
-      "theme": "Informations sur les produits et services",
+      "theme": "Information sur les produits et services",
       "defaultStatus": "NT",
       "defaultDerogation": "N"
     },
     {
       "id": 141,
+      "critere": "14.3",
+      "recommandation": "Les informations sur les services sont-elles conformes aux règles d’accessibilité numérique ?",
+      "level": "AA",
+      "theme": "Information sur les produits et services",
+      "defaultStatus": "NT",
+      "defaultDerogation": "N"
+    },
+    {
+      "id": 142,
       "critere": "15.1",
       "recommandation": "Chaque outil d’édition permet-il de définir les informations d’accessibilité nécessaires pour créer un contenu conforme aux règles d’accessibilité numérique ?",
       "level": "AA",
@@ -1272,7 +1281,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 142,
+      "id": 143,
       "critere": "15.2",
       "recommandation": "Chaque outil d’édition met-il à disposition des aides à la création de contenus conformes aux règles d’accessibilité numérique ?",
       "level": "AA",
@@ -1281,7 +1290,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 143,
+      "id": 144,
       "critere": "15.3",
       "recommandation": "Le contenu généré par chaque transformation des contenus est-il conforme aux règles d’accessibilité numérique (hors cas particuliers) ?",
       "level": "AA",
@@ -1290,7 +1299,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 144,
+      "id": 145,
       "critere": "15.4",
       "recommandation": "Pour chaque erreur d’accessibilité relevée par un test d’accessibilité automatique ou semi-automatique, l’outil d’édition fournit-il des suggestions de réparation ?",
       "level": "AA",
@@ -1299,7 +1308,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 145,
+      "id": 146,
       "critere": "15.5",
       "recommandation": "Pour chaque ensemble de gabarits, un gabarit au moins permet de répondre aux règles d’accessibilité numérique. Cette règle est-elle respectée ?",
       "level": "A",
@@ -1308,7 +1317,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 146,
+      "id": 147,
       "critere": "16.1",
       "recommandation": "Chaque service d’assistance fournit-il des informations relatives aux fonctionnalités d’accessibilité et à la compatibilité avec l’accessibilité, décrites dans la documentation du site web ?",
       "level": "AA",
@@ -1317,7 +1326,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 147,
+      "id": 148,
       "critere": "16.2",
       "recommandation": "La documentation fournie par le service d’assistance est-elle conforme aux règles d’accessibilité numérique ?",
       "level": "AA",
@@ -1326,7 +1335,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 148,
+      "id": 149,
       "critere": "17.1",
       "recommandation": "Pour chaque application web de communication orale en temps réel qui peut interagir avec d’autres applications de communication orale en temps réel, la documentation technique référence-t-elle les spécifications pour l’interopérabilité audio ?",
       "level": "AA",
@@ -1335,7 +1344,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 149,
+      "id": 150,
       "critere": "17.2",
       "recommandation": "Pour chaque application web de communication orale en temps réel, l’application est-elle capable de capter, transmettre et restituer la communication orale sur une gamme de fréquences dont la limite inférieure est de 250 Hz au plus et la limite supérieure est de 7 000 Hz au moins ?",
       "level": "A",
@@ -1344,7 +1353,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 150,
+      "id": 151,
       "critere": "17.3",
       "recommandation": "Chaque application web qui permet une communication orale en temps réel dispose-t-elle d’une fonctionnalité de communication écrite en temps réel ?",
       "level": "A",
@@ -1353,7 +1362,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 151,
+      "id": 152,
       "critere": "17.4",
       "recommandation": "Pour chaque application web qui permet une communication orale et écrite en temps réel, les deux modes sont-ils utilisables simultanément ?",
       "level": "A",
@@ -1362,7 +1371,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 152,
+      "id": 153,
       "critere": "17.5",
       "recommandation": "Pour chaque application web qui permet une communication orale et écrite en temps réel, chaque action de communication agit simultanément sur l’ensemble des médias disponibles en une seule action, si nécessaire. Cette règle est-elle respectée ?",
       "level": "AA",
@@ -1371,7 +1380,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 153,
+      "id": 154,
       "critere": "17.6",
       "recommandation": "Pour chaque application web qui permet une communication orale et écrite en temps réel, les messages peuvent-ils être identifiés ?",
       "level": "A",
@@ -1380,16 +1389,16 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 154,
+      "id": 155,
       "critere": "17.7",
-      "recommandation": "Pour chaque application web qui permet une communication orale et écrite en temps réel qui permet d’identifier l’activité des interlocuteurs oralisants, il est possible d’identifier l’activité de tous les interlocuteurs utilisant le texte en temps réel de manière active. Cette règle est-elle respectée ?",
+      "recommandation": "Pour chaque application web offrant une communication orale et écrite en temps réel qui permet d’identifier l’activité des interlocuteurs oralisants, il est possible d’identifier l’activité de tous les interlocuteurs utilisant le texte en temps réel de manière active. Cette règle est-elle respectée ?",
       "level": "A",
       "theme": "Communication bidirectionnelle en temps réel et conversation totale",
       "defaultStatus": "NT",
       "defaultDerogation": "N"
     },
     {
-      "id": 155,
+      "id": 156,
       "critere": "17.8",
       "recommandation": "Pour chaque application web qui permet une communication orale et écrite en temps réel, un indicateur visuel de l’activité orale des autres participants est-il présent ?",
       "level": "A",
@@ -1398,7 +1407,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 156,
+      "id": 157,
       "critere": "17.9",
       "recommandation": "Pour chaque application web qui permet une communication orale et écrite en temps réel, les messages sont-ils présentés par ordre chronologique en blocs de texte ?",
       "level": "AA",
@@ -1407,7 +1416,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 157,
+      "id": 158,
       "critere": "17.10",
       "recommandation": "Pour chaque application web qui permet une communication orale et écrite en temps réel, l’intégralité du texte en temps réel échangé pendant une communication est-elle consultable ?",
       "level": "AA",
@@ -1416,7 +1425,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 158,
+      "id": 159,
       "critere": "17.11",
       "recommandation": "Pour chaque application web qui permet une communication orale et écrite en temps réel, et qui permet la génération de fréquences vocales, la méthode de génération de ces fréquences est-elle distincte de la méthode de saisie du texte en temps réel ?",
       "level": "A",
@@ -1425,16 +1434,16 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 159,
+      "id": 160,
       "critere": "17.12",
-      "recommandation": "Pour chaque application web qui permet une communication orale et écrite en temps réel, le délai de transmission de chaque unité de saisie est de 500ms ou moins. Cette règle est-elle respectée ?",
+      "recommandation": "Pour chaque application web qui permet une communication orale et écrite en temps réel, le délai de transmission de chaque unité de saisie est de 500 ms ou moins. Cette règle est-elle respectée ?",
       "level": "AA",
       "theme": "Communication bidirectionnelle en temps réel et conversation totale",
       "defaultStatus": "NT",
       "defaultDerogation": "N"
     },
     {
-      "id": 160,
+      "id": 161,
       "critere": "17.13",
       "recommandation": "Pour chaque application web qui permet une communication orale et écrite en temps réel, l’interface de saisie du texte en temps réel permet-elle la modification du texte en cours d’édition ?",
       "level": "A",
@@ -1443,7 +1452,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 161,
+      "id": 162,
       "critere": "17.14",
       "recommandation": "Pour chaque application web qui permet une communication orale et écrite en temps réel, la fonctionnalité de texte en temps réel est capable de recevoir et d’afficher simultanément au moins 90 caractères par seconde d’au moins 3 sources. Cette règle est-elle respectée ?",
       "level": "AA",
@@ -1452,7 +1461,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 162,
+      "id": 163,
       "critere": "17.15",
       "recommandation": "Pour chaque application web qui permet une communication orale et écrite en temps réel, la fonctionnalité de texte en temps réel prend-elle en charge l’ensemble des caractères nécessaires dans son contexte d’utilisation ?",
       "level": "A",
@@ -1461,7 +1470,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 163,
+      "id": 164,
       "critere": "17.16",
       "recommandation": "Pour chaque application web qui permet une communication orale et écrite en temps réel, la fonctionnalité de saisie du texte en temps réel autorise-t-elle toutes les méthodes de saisie de texte disponibles sur le terminal ?",
       "level": "A",
@@ -1470,7 +1479,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 164,
+      "id": 165,
       "critere": "17.17",
       "recommandation": "Pour chaque application web qui permet une communication orale et écrite en temps réel, la fonctionnalité de texte en temps réel est-elle disponible quels que soient les paramètres du système ou de l’application ?",
       "level": "AA",
@@ -1479,7 +1488,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 165,
+      "id": 166,
       "critere": "17.18",
       "recommandation": "La documentation de chaque application web de communication en temps réel qui dispose d’une fonctionnalité de communication écrite en temps réel référence-t-elle les spécifications pour permettre l’interopérabilité du texte en temps réel avec d’autres applications ?",
       "level": "A",
@@ -1488,7 +1497,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 166,
+      "id": 167,
       "critere": "17.19",
       "recommandation": "Pour chaque application web de télécommunication, les informations d’identification de l’interlocuteur qui initie un appel sont-elles accessibles ?",
       "level": "A",
@@ -1497,7 +1506,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 167,
+      "id": 168,
       "critere": "17.20",
       "recommandation": "Pour chaque application web qui dispose d’une messagerie vocale, d’un standard automatique ou d’un serveur vocal interactif, ces fonctionnalités sont-elles utilisables sans la nécessité d’écouter ou parler ?",
       "level": "A",
@@ -1506,7 +1515,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 168,
+      "id": 169,
       "critere": "17.21",
       "recommandation": "Pour chaque application web de communication orale en temps réel qui dispose d’une vidéo en temps réel, la résolution de la vidéo répond à la norme QVGA au moins. Cette règle est-elle respectée ?",
       "level": "AA",
@@ -1515,7 +1524,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 169,
+      "id": 170,
       "critere": "17.22",
       "recommandation": "Pour chaque application web de communication orale en temps réel qui dispose d’une vidéo en temps réel, la fréquence des images est de 20 images par seconde au moins. Cette règle est-elle respectée ?",
       "level": "AA",
@@ -1524,7 +1533,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 170,
+      "id": 171,
       "critere": "17.23",
       "recommandation": "Pour chaque application web de communication orale en temps réel qui dispose d’une vidéo en temps réel, le décalage entre la vidéo et les paroles ne doit pas être supérieur à 100 ms. Cette règle est-elle respectée ?",
       "level": "AA",
@@ -1533,7 +1542,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 171,
+      "id": 172,
       "critere": "17.24",
       "recommandation": "Pour chaque application web qui permet une communication orale et écrite en temps réel qui dispose d’une vidéo en temps réel, un indicateur visuel de l’activité orale est-il présent ?",
       "level": "A",
@@ -1542,7 +1551,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 172,
+      "id": 173,
       "critere": "17.25",
       "recommandation": "Pour chaque application web de communication orale et vidéo en temps réel qui permet d’identifier l’activité des interlocuteurs oralisants, il est possible d’identifier l’activité de tous les interlocuteurs signants. Cette règle est-elle respectée ?",
       "level": "A",
@@ -1551,7 +1560,7 @@
       "defaultDerogation": "N"
     },
     {
-      "id": 173,
+      "id": 174,
       "critere": "17.26",
       "recommandation": "Pour chaque application web de communication orale et vidéo en temps réel qui peut interagir avec d’autres applications de communication orale et vidéo en temps réel, la documentation technique référence-t-elle les spécifications pour l’interopérabilité vidéo ?",
       "level": "AA",
