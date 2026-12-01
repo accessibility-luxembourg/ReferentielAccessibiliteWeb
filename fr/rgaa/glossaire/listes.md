@@ -10,7 +10,7 @@ En HTML, les listes utilisent les éléments suivants :
 - Liste non ordonnée : éléments `<ul>` et `<li>` (chaque élément de la liste est affecté d’un marqueur non-indexé) ;
 - Liste de description : éléments `<dl>`, `<dt>` (terme à décrire) et `<dd>` (description).
 
-Note 1 : en HTML5, l’élément `<dl>` ne représente plus seulement une liste de définition, mais de manière générique toute liste de description qui peut comprendre comme groupe de termes-descriptions des noms et des définitions, des questions et réponses, des catégories et des sujets, etc.
+**Note :** en HTML5, l’élément `<dl>` ne représente plus seulement une liste de définition, mais de manière générique toute liste de description qui peut comprendre comme groupe de termes-descriptions des noms et des définitions, des questions et réponses, des catégories et des sujets, etc.
 
 La notion de « regroupés visuellement sous forme de liste » se caractérise par :
 

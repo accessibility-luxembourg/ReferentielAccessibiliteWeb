@@ -8,7 +8,7 @@ Le rapport de contraste est basé sur la différence de luminance relative entre
 
 - Si R sRGB ≤ 0,04045 alors R = R sRGB /12,92 sinon R = ((R sRGB +0,055)/1,055) ^ 2,4 ;
 - Si G sRGB ≤ 0,04045 alors G = G sRGB /12,92 sinon G = ((G sRGB +0,055)/1,055) ^ 2,4 ;
-- Si B sRGB ≤ 0,04045 alors B = B sRGB /12.92 sinon B = ((B sRGB +0,055)/1,055) ^ 2,4.
+- Si B sRGB ≤ 0,04045 alors B = B sRGB /12,92 sinon B = ((B sRGB +0,055)/1,055) ^ 2,4.
 
 et R sRGB, G sRGB et B sRGB sont définis par :
 

@@ -45,7 +45,7 @@ Objet d’un formulaire permettant à l’utilisateur :
 	- `checkbox` ;
 	- `radio` ;
 	- `switch`.
-- Les objets de formulaires et rôle WAI-ARIA suivants ne sont pas considérés comme des champs de formulaires :
+- Les objets de formulaires et rôle WAI-ARIA suivants ne sont pas considérés comme des champs de formulaire :
 	- `input type="submit"` ;
 	- `input type="reset"` ;
 	- `input type="hidden"` ;

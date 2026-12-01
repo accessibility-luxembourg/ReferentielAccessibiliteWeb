@@ -13,6 +13,6 @@ Une image sans légende peut définir :
 - Une image qui n’est pas insérée dans un élément `figure` ;
 - Une image insérée dans un élément `figure` sans élément `figcaption`.
 
-Note : lorsque le texte adjacent à l’image peut faire office de texte de remplacement, il n’est pas obligatoire de recourir à l’ensemble `figure`, `figcaption`, l’image pouvant être simplement traitée comme une image de décoration.
+**Note :** lorsque le texte adjacent à l’image peut faire office de texte de remplacement, il n’est pas obligatoire de recourir à l’ensemble `figure`, `figcaption`, l’image pouvant être simplement traitée comme une image de décoration.
 
 Vous pouvez consulter, à ce sujet, la note en anglais <span lang="en">[Requirements for providing text to act as an alternative for images](https://html.spec.whatwg.org/multipage/images.html#alt)</span>.

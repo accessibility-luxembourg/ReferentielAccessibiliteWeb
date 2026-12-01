@@ -26,7 +26,7 @@ Dans le cas où le nom accessible est obtenu à partir du contenu du lien, celui
 	- du texte contenu dans le lien et dans ses éléments enfants ;
 	- du nom accessible de la ou des images comprises dans le lien.
 
-Dans le cas d’un [lien SVG](#lien-svg) (version 1.1), le nom accessible  est déterminé selon l’ordre de priorité suivant :
+Dans le cas d’un [lien SVG](#lien-svg) (version 1.1), le nom accessible est déterminé selon l’ordre de priorité suivant :
 
 - Passage de texte associé par l’attribut WAI-ARIA `aria-labelledby` ;
 - Sinon, contenu de l’attribut WAI-ARIA `aria-label` ;

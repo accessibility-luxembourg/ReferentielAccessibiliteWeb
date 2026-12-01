@@ -1,3 +1,3 @@
 ---
-title: Pour chaque [conversion](#conversion) d’un [document](#document), les [informations relatives à l’accessibilité](#information-d-accessibilite) disponibles dans le document source sont-elles conservées dans le document de destination (hors cas particuliers) ?
+title: Dans chaque page web, chaque document bureautique est-il compatible avec l’accessibilité (hors cas particuliers) ?
 ---

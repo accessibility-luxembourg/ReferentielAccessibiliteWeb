@@ -12,4 +12,4 @@ Exemple :
 
 et
 
-`<p>Pour s’inscrire au cours du 18/10/2025 <a href="lien_doc.html">télécharger le formulaire</a></p>`).
+`<p>Pour s’inscrire au cours du 18/10/2025 <a href="lien_doc.html">télécharger le formulaire</a></p>`

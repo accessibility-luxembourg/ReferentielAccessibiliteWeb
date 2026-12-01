@@ -1,3 +1,3 @@
 ---
-title: Pour chaque étape d’un processus d’authentification, aucun [test cognitif](#test-cognitif) n’est requis, à moins que le test réponde à l’une des exigences suivantes. Cette règle est-elle respectée ?
+title: Chaque fonctionnalité d’identification ou de contrôle qui repose sur l’utilisation d’une [caractéristique biologique](#caracteristique-biologique) de l’utilisateur dispose-t-elle d’une méthode alternative qui ne repose pas sur une caractéristique biologique ?
 ---

@@ -17,4 +17,4 @@ Le critère ne s’applique pas lorsque la fonctionnalité nécessite que le com
 Deux exemples de mécanisme mis en place pour annuler ou abandonner une action déclenchée au moyen d’un dispositif de pointage sur un point unique de l’écran :
 
 - une fenêtre modale permettant d’annuler l’action après son achèvement ;
-- pour une fonction de glisser/déposer, le fait d’abandonner l’action si l’utilisateur relâche l’élément en dehors de la zone cible.
+- pour une fonction de glisser-déposer, le fait d’abandonner l’action si l’utilisateur relâche l’élément en dehors de la zone cible.

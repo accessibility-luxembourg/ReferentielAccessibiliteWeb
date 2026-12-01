@@ -1,3 +1,3 @@
 ---
-title: Pour chaque application web qui permet une [communication orale](#application-web-de-communication-orale-bidirectionnelle) et [écrite en temps réel](#communication-ecrite-en-temps-reel) qui permet d’identifier l’activité des interlocuteurs oralisants, il est possible d’identifier l’activité de tous les interlocuteurs utilisant le texte en temps réel de manière active. Cette règle est-elle respectée ?
+title: Pour chaque application web offrant une [communication orale](#application-web-de-communication-orale-bidirectionnelle-en-temps-reel) et [écrite en temps réel](#communication-ecrite-en-temps-reel) qui permet d’identifier l’activité des interlocuteurs oralisants, il est possible d’identifier l’activité de tous les interlocuteurs utilisant le texte en temps réel de manière active. Cette règle est-elle respectée ?
 ---

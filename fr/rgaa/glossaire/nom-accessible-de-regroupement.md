@@ -5,7 +5,7 @@ RAWEB1.1: legende
 
 Le nom accessible d’un regroupement informe sur la nature de la liaison d’un groupe de champs. 
 
-Dans le cas d’un regroupement réalisé avec  `<fieldset>`, le nom accessible du regroupement est déterminé selon l’ordre de priorité suivant : 
+Dans le cas d’un regroupement réalisé avec `<fieldset>`, le nom accessible du regroupement est déterminé selon l’ordre de priorité suivant : 
 
 - Passage de texte associé par l’attribut WAI-ARIA `aria-labelledby` ;
 - Sinon, contenu de l’attribut WAI-ARIA `aria-label` ;

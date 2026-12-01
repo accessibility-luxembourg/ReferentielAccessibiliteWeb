@@ -9,10 +9,10 @@ Il existe différents types de **menu de navigation** ({% crit 12.1 %} et {% cri
 - Un menu de navigation principal ;
 - Un menu de sous-rubrique ;
 - Un menu contextuel ;
-- Une liste de liens vers des pages apparentées ;
+- Une liste de liens vers des pages apparentées ;
 - Une table des matières concernant un ensemble de pages.
 
-Note : Les liens de pied de page renvoyant vers les mentions légales, plan du site et autres informations concernant le site ne sont pas considérés comme un menu de navigation principal.
+**Note :** les liens de pied de page renvoyant vers les mentions légales, plan du site et autres informations concernant le site ne sont pas considérés comme un menu de navigation principal.
 
 Les principales **barres de navigation** ({% crit 12.4 %}) sont :
 

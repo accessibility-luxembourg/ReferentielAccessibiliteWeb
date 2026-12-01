@@ -13,4 +13,4 @@ Le critère ne s’applique pas lorsque :
 
 - la page est la page d’accueil ;
 - le site web est constitué d’une seule page ;
-- le changement fait suite à une modification (zoom, orientation, …) initiée par l’utilisateur.
+- le changement fait suite à une modification (zoom, orientation…) initiée par l’utilisateur.

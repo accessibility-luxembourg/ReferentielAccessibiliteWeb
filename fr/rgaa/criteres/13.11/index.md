@@ -1,3 +1,3 @@
 ---
-title: Pour chaque [CAPTCHA](#captcha), une solution d’accès alternatif au contenu ou à la fonction du CAPTCHA est-elle présente ?
+title: Chaque [CAPTCHA](#captcha) est-il immédiatement précédé d’un texte permettant d’identifier sa nature et sa fonction (hors cas particuliers) ?
 ---

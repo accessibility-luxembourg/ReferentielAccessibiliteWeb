@@ -10,4 +10,4 @@ Une tâche qui exige de l’utilisateur qu’il mémorise, manipule ou retranscr
 - la réalisation de calculs ;
 - la résolution d’énigmes.
 
-Les identifiants courants, tels que le nom, l’adresse e-mail et le numéro de téléphone, ne sont pas considérés comme des tests cognitifs, car ils sont propres à l’utilisateur et restent les mêmes d’un site web à l’autre.
+Les identifiants courants, tels que le nom, l’adresse de courriel et le numéro de téléphone, ne sont pas considérés comme des tests cognitifs, car ils sont propres à l’utilisateur et restent les mêmes d’un site web à l’autre.

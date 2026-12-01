@@ -7,9 +7,9 @@ Dans ce cadre, le référentiel d’évaluation de l’accessibilité Web (RAWeb
 
 La méthode technique du RAWeb couvre uniquement les sites web, les applications mobiles natives sont couvertes par le [RAAM 2](../raam2/index.html).
 
-Elle comporte 175 critères de contrôle. 
+Elle comporte 174 critères de contrôle. 
 
-Ce référentiel propose un cadre opérationnel de vérification de la conformité aux exigences d’accessibilité. Dès lors, elle permet de vérifier qu’une application mobile est conforme aux critères décrits dans la [norme européenne EN 301 549 (.pdf)](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf) pour les sections suivantes&nbsp;: 
+Ce référentiel propose un cadre opérationnel de vérification de la conformité aux exigences d’accessibilité. Dès lors, il permet de vérifier qu’un site web est conforme aux critères décrits dans la [norme européenne EN 301 549 (.pdf)](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf) pour les sections suivantes&nbsp;: 
 
 - 5 *Generic requirements*{lang=en}
 - 6 *ICT supporting real-time bidirectional communication*{lang=en}
@@ -20,11 +20,11 @@ Ce référentiel propose un cadre opérationnel de vérification de la conformit
 
 Certains tests font référence à des techniques d’implémentation (HTML, CSS, JavaScript…) pour vérifier que le critère est respecté afin de réduire la marge d’interprétation quant au respect des normes d’accessibilité.
 
-Certains tests, concernant notamment les composants d’interface développés en JavaScript, requièrent de vérifier la restitution des contenus avec des technologies d’assistance associées à des navigateurs et des systèmes d’exploitation. L’environnement de test (ou « Base de référence ») est décrit sur la page [Environnement de test](environnement.html).
+Certains tests, concernant notamment les composants d’interface développés en JavaScript, requièrent de vérifier la restitution des contenus avec des technologies d’assistance associées à des navigateurs et des systèmes d’exploitation. L’environnement de test (ou « Base de référence ») est décrit sur la page [Environnement de test](environnement.html).
 
-D’autres critères spécifiques de la norme européenne liés à des éléments particuliers ne sont pas transposés dans le présent référentiel. Les entités concernées doivent se référer directement à la norme européenne EN 301 549 V4.1.1 : 
+D’autres critères spécifiques de la norme européenne liés à des éléments particuliers ne sont pas transposés dans le présent référentiel. Les entités concernées doivent se référer directement à la norme européenne EN 301 549 V4.1.1 : 
 
-- Les guides électroniques des programmes (GEP) sont concernés par 2 critères (12.4 <span lang="en">Electronic program guides</span> et 12.5 <span lang="en">Electronic program guides display</span>) ;
+- Les guides électroniques des programmes (GEP) sont concernés par 2 critères (12.4 <span lang="en">Electronic program guides</span> et 12.5 <span lang="en">Electronic program guides display</span>) ;
 - Les services de relais ou d’urgence (section 12 <span lang="en">ICT providing relay or emergency service access</span>).
 
 La présente version est la version 2, et contient des contenus issus du [RGAA 4.1.2](https://accessibilite.numerique.gouv.fr/). Ce référentiel a été adapté par le [Service information et presse (SIP)](https://sip.gouvernement.lu/) pour faire référence au cadre légal luxembourgeois. Les sources sont disponibles sur le dépôt GitHub [accessibility-luxembourg/ReferentielAccessibiliteWeb](https://github.com/accessibility-luxembourg/ReferentielAccessibiliteWeb).
@@ -32,7 +32,7 @@ En cas de défaut constaté sur ce référentiel, vous pouvez créer un ticket d
 
 ### Concernant les niveaux des critères
 
-WCAG propose une classification des critères en 3 niveaux : A, AA ou AAA. L’affection d’un critère à l’un ou l’autre des niveaux dépend d’[un certain nombre d’éléments documentés par le groupe de travail des WCAG](https://www.w3.org/WAI/WCAG22/Understanding/conformance#levels) et permet de jauger notamment de sa criticité. Ainsi, les critères associés à un niveau A sont réputés être les plus critiques pour les utilisateurs. 
+Les WCAG proposent une classification des critères en 3 niveaux : A, AA ou AAA. L’affectation d’un critère à l’un ou l’autre des niveaux dépend d’[un certain nombre d’éléments documentés par le groupe de travail des WCAG](https://www.w3.org/WAI/WCAG22/Understanding/conformance#levels) et permet de jauger notamment de sa criticité. Ainsi, les critères associés à un niveau A sont réputés être les plus critiques pour les utilisateurs. 
 
 La norme européenne EN 301 549 intègre les critères WCAG de niveau A et AA, mais ne les affiche jamais dans le document officiel.
 
@@ -46,6 +46,7 @@ Ainsi, bien que la norme n’en définisse pas pour les critères hors WCAG, il 
 ### Sommaire
 
   * [Critères et tests](criteres.html)
+  * [Critères et tests suivant la structure de la norme européenne](criteres-en.html)
   * [Glossaire](glossaire.html)
   * [Méthodologie de test](methodo-test.html)
   * [Environnement de test](environnement.html)
